@@ -11,7 +11,7 @@ website:
     right:
       - href: posts.qmd
         text: Posts
-      - href: publications.qmd
+      - href: pubs.qmd
         text: Publications
       - href: presentations.qmd
         text: Presentations

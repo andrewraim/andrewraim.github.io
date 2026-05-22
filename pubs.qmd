@@ -24,102 +24,102 @@ Bibtex entries for the following are [here](bib/articles.qmd).
 1. Andrew M. Raim, James A. Livsey, and Kyle M. Irimata (2026). Rejection
    sampling with vertical weighted strips. Statistics and Computing, 36(4).
    [[preprint](https://arxiv.org/abs/2401.09696)]
-   [[doi](https://doi.org/10.1007/s11222-026-10882-0)].
+   [[www](https://doi.org/10.1007/s11222-026-10882-0)].
 
 1. Andrew M. Raim (2023). Direct sampling with a step function. Statistics and
    Computing, 33(1).
    [[preprint](https://arxiv.org/abs/2203.15852)]
-   [[doi](https://doi.org/10.1007/s11222-022-10188-x)].
+   [[www](https://doi.org/10.1007/s11222-022-10188-x)].
 
 1. Andrew M. Raim, Thomas Mathew, Kimberly F. Sellers, Renee Ellis, and Mikelyn
    Meyers (2023). Design and sample size determination for experiments on
    nonresponse followup using a sequential regression model. Journal of
    Official Statistics, 39(2), 173-202.
    [[preprint](https://www.census.gov/library/working-papers/2020/adrm/RRS2020-03.html)]
-   [[doi](https://doi.org/doi:10.2478/jos-2023-0009)].
+   [[www](https://doi.org/doi:10.2478/jos-2023-0009)].
 
 1. Andrew M. Raim, Elizabeth Nichols, and Thomas Mathew (2023). A statistical
    comparison of call volume uniformity due to mailing strategy. Journal of
    Official Statistics, 39(1), 103-121.
    [[preprint](https://www.census.gov/library/working-papers/2018/adrm/RRS2018-09.html)]
-   [[doi](https://doi.org/10.2478/jos-2023-0005)].
+   [[www](https://doi.org/10.2478/jos-2023-0005)].
 
 1. Ryan Janicki, Andrew M. Raim, Scott H. Holan, and Jerry J. Maples (2022).
    Bayesian nonparametric multivariate spatial mixture mixed effects models
    with application to American Community Survey special tabulations. The
    Annals of Applied Statistics, 16(1), 144-168.
    [[preprint](https://arxiv.org/abs/2009.12351)]
-   [[doi](https://doi.org/10.1214/21-AOAS1494)].
+   [[www](https://doi.org/10.1214/21-AOAS1494)].
 
 1. Andrew M. Raim, Scott H. Holan, Jonathan R. Bradley, and Christopher K.
    Wikle (2021). Spatio-temporal change of support modeling with R.
    Computational Statistics, 36(1), 749-780.
    [[preprint](https://arxiv.org/abs/1904.12092)]
-   [[doi](https://doi.org/10.1007/s00180-020-01029-4)].
+   [[www](https://doi.org/10.1007/s00180-020-01029-4)].
 
 1. Sean Martin, Andrew Raim, Wen Huang, and Kofi Adragni (2020). ManifoldOptim:
    An R interface to the ROPTLIB library for Riemannian manifold optimization.
    Journal of Statistical Software, 93(1), 1-32.
-   [[doi](https://doi.org/10.18637/jss.v093.i01)].
+   [[www](https://doi.org/10.18637/jss.v093.i01)].
 
 1. Darcy Steeg Morris, Andrew M. Raim, and Kimberly F. Sellers (2020). A
    Conway-Maxwell-multinomial distribution for flexible modeling of clustered
    categorical data. Journal of Multivariate Analysis, 179, 104651.
    [[preprint](https://arxiv.org/abs/1911.02131)]
-   [[doi](https://doi.org/10.1016/j.jmva.2020.104651)].
+   [[www](https://doi.org/10.1016/j.jmva.2020.104651)].
 
 1. Sai K. Popuri, Andrew M. Raim, Nagaraj K. Neerchal, and Matthias K. Gobbert
    (2018). Parallelizing computation of expected values in recombinant binomial
    trees. Journal of Statistical Computation and Simulation, 88(4), 657-674.
    [[preprint](https://arxiv.org/abs/1701.03512)]
-   [[doi](https://doi.org/10.1080/00949655.2017.1402898)].
+   [[www](https://doi.org/10.1080/00949655.2017.1402898)].
 
 1. Andrew M. Raim, Nagaraj K. Neerchal, and Jorge G. Morel (2018). An extension
    of generalized linear models to finite mixture outcome distributions.
    Journal of Computational and Graphical Statistics, 27(3), 587-601.
    [[preprint](https://arxiv.org/abs/1612.03302)]
-   [[doi](https://doi.org/10.1080/10618600.2017.1391698)].
+   [[www](https://doi.org/10.1080/10618600.2017.1391698)].
 
 1. Andrew M. Raim, Nagaraj K. Neerchal, and Jorge G. Morel (2017). An
    approximation to the information matrix of exponential family finite
    mixtures. Annals of the Institute of Statistical Mathematics, 69(2), 333-364.
    [[preprint](https://andrewraim.github.io/downloads/doc/RaimEtAlAfimExpFam2014.pdf)]
-   [[doi](https://doi.org/10.1007/s10463-015-0542-9)].
+   [[www](https://doi.org/10.1007/s10463-015-0542-9)].
 
 1. Derek S. Young, Andrew M. Raim, and Nancy R. Johnson (2017). Zero-inflated
    modelling for characterizing coverage errors of extracts from the US Census
    Bureau’s Master Address File. Journal of the Royal Statistical Society:
    Series A, 180(1), 73-97.
-   [[doi](https://doi.org/10.1111/rssa.12183)].
+   [[www](https://doi.org/10.1111/rssa.12183)].
 
 1. Kofi P. Adragni, Elias Al-Najjar, Sean Martin, Sai K. Popuri, and Andrew M.
    Raim (2016). Group-wise sufficient dimension reduction with principal fitted
    components. Computational Statistics, 31(3), 923-941.
-   [[doi](https://doi.org/10.1007/s00180-015-0611-9)].
+   [[www](https://doi.org/10.1007/s00180-015-0611-9)].
 
 1. Kimberly F. Sellers and Andrew Raim (2016). A flexible zero-inflated model
    to address data dispersion. Computational Statistics and Data Analysis, 99,
    68-80.
    [[preprint](https://faculty.georgetown.edu/kfs7/MY%20PUBLICATIONS/SellersAndRaim2016CSDA.pdf)]
-   [[doi](https://doi.org/10.1016/j.csda.2016.01.007)].
+   [[www](https://doi.org/10.1016/j.csda.2016.01.007)].
 
 1. Kofi Placid Adragni and Andrew M. Raim (2014). ldr: An R software package
    for likelihood-based sufficient dimension reduction. Journal of Statistical
    Software, 61(3).
-   [[doi](https://doi.org/10.18637/jss.v061.i03)].
+   [[www](https://doi.org/10.18637/jss.v061.i03)].
 
 1. Andrew M. Raim, Minglei Liu, Nagaraj K. Neerchal, and Jorge G. Morel (2014).
    On the method of approximate Fisher scoring for finite mixtures of
    multinomials. Statistical Methodology, 18, 115-130.
    [[preprint](https://andrewraim.github.io/downloads/doc/RaimEtAlStamet2014.pdf)]
-   [[doi](https://doi.org/10.1016/j.stamet.2013.10.002)].
+   [[www](https://doi.org/10.1016/j.stamet.2013.10.002)].
 
 1. Andrew M. Raim, Matthias K. Gobbert, Nagaraj K. Neerchal, and Jorge G. Morel
    (2013). Maximum-likelihood estimation of the random-clumped multinomial
    model as a prototype problem for large-scale statistical computing. Journal
    of Statistical Computation and Simulation, 83(12), 2178-2194.
    [[preprint](https://userpages.umbc.edu/~gobbert/papers/RaimEtAlJSCS2010.pdf)]
-   [[doi](https://doi.org/10.1080/00949655.2012.684095)].
+   [[www](https://doi.org/10.1080/00949655.2012.684095)].
 
 # Selected Reports, Proceedings, and Others
 Bibtex entries for the following are [here](bib/reports.qmd).
@@ -186,7 +186,7 @@ Bibtex entries for the following are [here](bib/reports.qmd).
    Attitudinal and behavioral differences between older and younger adults
    using mobile devices. In Human aspects of IT for the aged population.
    Technologies, design and user experience. Springer Nature Switzerland AG.
-   [[doi](https://doi.org/10.1007/978-3-030-50252-2_25)].
+   [[www](https://doi.org/10.1007/978-3-030-50252-2_25)].
 
 1. Elizabeth Nichols, Sarah Konya, Rachel Horwitz, and Andrew Raim (2019). 2020
    census research and testing report: The effect of the mail delivery date on

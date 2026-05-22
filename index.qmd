@@ -35,11 +35,11 @@ attended the [University of Maryland, Baltimore County][umbc] for
 [computer science][csee] as an undergraduate and a part-time masters student,
 then for [statistics][mathstat] as a graduate student.
 
-I am an enthusiastic user of Linux and open source software and attempt to
-list favorite computing [resources](resources.qmd) as I discover them. I have
-some [contributions](software.qmd) of my own, mostly in the form of R packages,
-utilities, and document templates. I occasionally write [posts](posts.qmd)
-about some of these things.
+I am an enthusiastic user of Linux and open source software and attempt to list
+favorite computing [resources](resources.qmd) as I discover them. I have some
+[contributions](software.qmd), mostly in the form of R packages, utilities, and
+document templates. I occasionally write [posts](posts.qmd) about some of these
+things.
 
 The best way to contact me is to email `andrew dot raim at gmail dot com`.
 
