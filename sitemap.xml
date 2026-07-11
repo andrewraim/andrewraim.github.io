@@ -1,43 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://andrewraim.github.io/posts/2022-11-15-compoissonreg.html</loc>
+    <loc>https://andrewraim.github.io/post/2022-11-15-compoissonreg.html</loc>
     <lastmod>2025-11-03T16:02:37.434Z</lastmod>
   </url>
   <url>
-    <loc>https://andrewraim.github.io/posts/2020-08-03-jsm2020.html</loc>
+    <loc>https://andrewraim.github.io/post/2020-08-03-jsm2020.html</loc>
     <lastmod>2025-11-03T16:02:37.434Z</lastmod>
   </url>
   <url>
-    <loc>https://andrewraim.github.io/posts/2025-11-05-vws-R.html</loc>
-    <lastmod>2025-11-05T14:02:22.243Z</lastmod>
+    <loc>https://andrewraim.github.io/post/2025-11-05-vws-R.html</loc>
+    <lastmod>2026-07-11T13:17:40.522Z</lastmod>
   </url>
   <url>
-    <loc>https://andrewraim.github.io/posts/2023-02-27-shiny-leaflet.html</loc>
-    <lastmod>2025-11-03T16:02:37.435Z</lastmod>
+    <loc>https://andrewraim.github.io/post/2023-02-27-shiny-leaflet.html</loc>
+    <lastmod>2026-07-11T11:27:33.843Z</lastmod>
   </url>
   <url>
-    <loc>https://andrewraim.github.io/posts/2026-01-09-vim-ide-II.html</loc>
+    <loc>https://andrewraim.github.io/post/2026-01-09-vim-ide-II.html</loc>
     <lastmod>2026-01-10T13:03:24.840Z</lastmod>
   </url>
   <url>
-    <loc>https://andrewraim.github.io/posts/2024-07-16-fntl.html</loc>
-    <lastmod>2025-11-28T14:52:21.457Z</lastmod>
+    <loc>https://andrewraim.github.io/post/2024-07-16-fntl.html</loc>
+    <lastmod>2026-07-11T13:16:19.056Z</lastmod>
   </url>
   <url>
-    <loc>https://andrewraim.github.io/posts/2017-03-15-website.html</loc>
+    <loc>https://andrewraim.github.io/post/2017-03-15-website.html</loc>
     <lastmod>2025-11-28T12:32:27.432Z</lastmod>
   </url>
   <url>
-    <loc>https://andrewraim.github.io/posts/2017-08-07-umbc-workshop-Rcpp.html</loc>
+    <loc>https://andrewraim.github.io/post/2017-08-07-umbc-workshop-Rcpp.html</loc>
     <lastmod>2025-11-03T16:02:37.434Z</lastmod>
   </url>
   <url>
-    <loc>https://andrewraim.github.io/posts/2026-01-06-bash-prompt.html</loc>
+    <loc>https://andrewraim.github.io/post/2026-01-06-bash-prompt.html</loc>
     <lastmod>2026-01-07T21:29:09.456Z</lastmod>
   </url>
   <url>
-    <loc>https://andrewraim.github.io/posts/2023-02-12-worker.html</loc>
+    <loc>https://andrewraim.github.io/post/2023-02-12-worker.html</loc>
     <lastmod>2025-11-03T16:02:37.435Z</lastmod>
   </url>
   <url>
@@ -49,15 +49,15 @@
     <lastmod>2025-11-03T16:02:37.049Z</lastmod>
   </url>
   <url>
-    <loc>https://andrewraim.github.io/software.html</loc>
-    <lastmod>2026-03-18T16:07:43.414Z</lastmod>
+    <loc>https://andrewraim.github.io/post.html</loc>
+    <lastmod>2026-07-11T13:11:22.887Z</lastmod>
   </url>
   <url>
-    <loc>https://andrewraim.github.io/presentations.html</loc>
-    <lastmod>2025-11-03T16:02:37.435Z</lastmod>
+    <loc>https://andrewraim.github.io/index.html</loc>
+    <lastmod>2026-07-11T11:28:58.792Z</lastmod>
   </url>
   <url>
-    <loc>https://andrewraim.github.io/resources.html</loc>
+    <loc>https://andrewraim.github.io/resource.html</loc>
     <lastmod>2026-04-11T14:01:10.932Z</lastmod>
   </url>
   <url>
@@ -73,59 +73,59 @@
     <lastmod>2025-11-03T16:02:37.435Z</lastmod>
   </url>
   <url>
-    <loc>https://andrewraim.github.io/index.html</loc>
-    <lastmod>2026-05-22T00:50:07.823Z</lastmod>
+    <loc>https://andrewraim.github.io/pub.html</loc>
+    <lastmod>2026-07-11T13:26:06.887Z</lastmod>
   </url>
   <url>
-    <loc>https://andrewraim.github.io/posts.html</loc>
-    <lastmod>2025-11-03T16:02:37.433Z</lastmod>
+    <loc>https://andrewraim.github.io/presentation.html</loc>
+    <lastmod>2025-11-03T16:02:37.435Z</lastmod>
   </url>
   <url>
-    <loc>https://andrewraim.github.io/pubs.html</loc>
-    <lastmod>2026-05-22T00:47:43.838Z</lastmod>
+    <loc>https://andrewraim.github.io/software.html</loc>
+    <lastmod>2026-03-18T16:07:43.414Z</lastmod>
   </url>
   <url>
     <loc>https://andrewraim.github.io/bib/reports.html</loc>
     <lastmod>2025-11-03T16:02:37.049Z</lastmod>
   </url>
   <url>
-    <loc>https://andrewraim.github.io/posts/2024-12-11-stats4.html</loc>
+    <loc>https://andrewraim.github.io/post/2024-12-11-stats4.html</loc>
+    <lastmod>2026-07-11T13:17:04.172Z</lastmod>
+  </url>
+  <url>
+    <loc>https://andrewraim.github.io/post/2023-05-01-sendmail-R.html</loc>
     <lastmod>2025-11-03T16:02:37.435Z</lastmod>
   </url>
   <url>
-    <loc>https://andrewraim.github.io/posts/2023-05-01-sendmail-R.html</loc>
-    <lastmod>2025-11-03T16:02:37.435Z</lastmod>
-  </url>
-  <url>
-    <loc>https://andrewraim.github.io/posts/2026-01-03-vim-ide.html</loc>
+    <loc>https://andrewraim.github.io/post/2026-01-03-vim-ide.html</loc>
     <lastmod>2026-01-07T14:28:55.695Z</lastmod>
   </url>
   <url>
-    <loc>https://andrewraim.github.io/posts/2024-01-19-vws.html</loc>
-    <lastmod>2025-11-03T16:02:37.435Z</lastmod>
+    <loc>https://andrewraim.github.io/post/2024-01-19-vws.html</loc>
+    <lastmod>2026-07-11T13:16:05.060Z</lastmod>
   </url>
   <url>
-    <loc>https://andrewraim.github.io/posts/2025-09-23-saevws.html</loc>
-    <lastmod>2025-11-05T14:55:28.333Z</lastmod>
+    <loc>https://andrewraim.github.io/post/2025-09-23-saevws.html</loc>
+    <lastmod>2026-07-11T13:17:27.752Z</lastmod>
   </url>
   <url>
-    <loc>https://andrewraim.github.io/posts/2023-02-11-latex-tables-from-R.html</loc>
-    <lastmod>2025-12-28T17:04:38.043Z</lastmod>
+    <loc>https://andrewraim.github.io/post/2023-02-11-latex-tables-from-R.html</loc>
+    <lastmod>2026-07-11T13:12:58.190Z</lastmod>
   </url>
   <url>
-    <loc>https://andrewraim.github.io/posts/2022-08-15-sfreader.html</loc>
+    <loc>https://andrewraim.github.io/post/2022-08-15-sfreader.html</loc>
     <lastmod>2025-11-03T16:02:37.434Z</lastmod>
   </url>
   <url>
-    <loc>https://andrewraim.github.io/posts/2022-06-27-knitr-latex.html</loc>
+    <loc>https://andrewraim.github.io/post/2022-06-27-knitr-latex.html</loc>
     <lastmod>2025-11-03T16:02:37.434Z</lastmod>
   </url>
   <url>
-    <loc>https://andrewraim.github.io/posts/2023-04-20-bivariate-ordinal-maps.html</loc>
-    <lastmod>2025-11-03T16:02:37.435Z</lastmod>
+    <loc>https://andrewraim.github.io/post/2023-04-20-bivariate-ordinal-maps.html</loc>
+    <lastmod>2026-07-11T13:15:38.404Z</lastmod>
   </url>
   <url>
-    <loc>https://andrewraim.github.io/posts/2017-12-20-kerala-workshop.html</loc>
-    <lastmod>2025-11-03T16:02:37.434Z</lastmod>
+    <loc>https://andrewraim.github.io/post/2017-12-20-kerala-workshop.html</loc>
+    <lastmod>2026-07-11T11:28:11.867Z</lastmod>
   </url>
 </urlset>
