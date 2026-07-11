@@ -7,7 +7,7 @@ categories:
 bibliography: ../bib/web.bib
 ---
 
-@VWS2024 consider a method of proposal construction for rejection sampling
+@vws-2024 consider a method of proposal construction for rejection sampling
 referred to as vertical weighted strips (VWS). Here, the target density is
 regarded as a weighted density; i.e., the product of a weight function and a
 simpler ("base") density function. The practitioner majorizes the weight

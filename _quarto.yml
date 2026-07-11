@@ -2,22 +2,22 @@ project:
   type: website
   resources:
     - bib/*_bib.html
-    - downloads
+    - download
 
 website:
   title: "Andrew M. Raim"
   site-url: "https://andrewraim.github.io"
   navbar:
     right:
-      - href: posts.qmd
+      - href: post.qmd
         text: Posts
-      - href: pubs.qmd
+      - href: pub.qmd
         text: Publications
-      - href: presentations.qmd
+      - href: presentation.qmd
         text: Presentations
       - href: software.qmd
         text: Software
-      - href: resources.qmd
+      - href: resource.qmd
         text: Resources
   search: false
   page-footer: 
@@ -30,7 +30,7 @@ format:
   html:
     theme:
       - default
-      - styles.css
+      - style.css
     toc: false
     linestretch: 1.2
     fontsize: 12pt

@@ -17,14 +17,15 @@ library(stats4)
 
 # Introduction
 
-The [stats4][stats4-url] package included in R provides a layer of usability on top of
-`optim` for numerial maximum likelihood (ML). For example, the user can request 
-an estimate of the covariance matrix associated with the ML estimates rather
-than computing it manually. According to @HenningsenToomet2011, `stats4` has
-been bundled into R since 2003, but I only found out about it recently. In this
-post, we will present some brief examples using `stats4`. Note that the [maxLik][maxLik-url]
-package presented by @HenningsenToomet2011 covers similar ground with additional
-functionality; therefore it may also be of interest.
+The [stats4][stats4-url] package included in R provides a layer of usability on
+top of `optim` for numerial maximum likelihood (ML). For example, the user can
+request an estimate of the covariance matrix associated with the ML estimates
+rather than computing it manually. According to @Henningsen-Toomet-2011,
+`stats4` has been bundled into R since 2003, but I only found out about it
+recently. In this post, we will present some brief examples using `stats4`.
+Note that the [maxLik][maxLik-url] package presented by @Henningsen-Toomet-2011
+covers similar ground with additional functionality; therefore it may also be
+of interest.
 
 [stats4-url]: https://stat.ethz.ch/R-manual/R-devel/library/stats4/html/00Index.html
 [maxLik-url]: https://cran.r-project.org/package=maxLik
@@ -172,3 +173,4 @@ data.frame(EST = tx_hat, SD = sd_tx_hat, LO = tx_lo, HI = tx_hi) %>%
 ```
 
 # References
+

@@ -29,7 +29,7 @@ Follow instructions to install Docker based on your computing platform (Windows,
 ## Windows
 Note that Windows users who do not have Windows 10 Pro or Enterprise - which will probably be most of us - will need a version of Docker called [Docker Toolbox](https://docs.docker.com/toolbox/overview/). Once it is installed, open the Docker Quickstart Terminal to issue commands, which should appear as follows.
 
-![Logging into Rstudio Server](/images/Kerala2018/win-docker-prompt.png)
+![Logging into Rstudio Server](/image/Kerala2018/win-docker-prompt.png)
 
 Take note of the IP address listed in the output; we will use it later when connecting to Rstudio.
 
@@ -141,11 +141,11 @@ $ docker-machine ls
 
 A login prompt should appear in your browser. Enter `rstudio` as both the username and the password.
 
-![Logging into Rstudio Server](/images/Kerala2018/rstudio-server-login.png)
+![Logging into Rstudio Server](/image/Kerala2018/rstudio-server-login.png)
 
 Now you should be ready to use Rstudio in your web browser.
 
-![Rstudio Server in browser](/images/Kerala2018/rstudio-server-screen.png)
+![Rstudio Server in browser](/image/Kerala2018/rstudio-server-screen.png)
 
 ## R Commander
 To launch the R Commander GUI, first start R via the command line or Rstudio. Then issue the following command.

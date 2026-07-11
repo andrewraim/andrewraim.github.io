@@ -11,12 +11,13 @@ Bibtex entries for the following are [here](bib/manuscripts.qmd).
 
 1. Andrew M. Raim, Kyle M. Irimata, and James A. Livsey (2025+). Self-tuned
    Rejection sampling within Gibbs and a case study in small area estimation.
+   Under revision.
    [[preprint](https://arxiv.org/abs/2509.17155)].
 
 1. Yi Huang, Karen Bandeen-Roche, Xiaoyu Dong, Andrew M. Raim, and Cunlin Wang
    (2024+). Latent propensity score approach for average causal effect
-   estimation in observational studies with covariate measurement error. (In
-   preparation).
+   estimation in observational studies with covariate measurement error. In
+   preparation.
 
 # Selected Journal Articles
 Bibtex entries for the following are [here](bib/articles.qmd).
@@ -83,7 +84,7 @@ Bibtex entries for the following are [here](bib/articles.qmd).
 1. Andrew M. Raim, Nagaraj K. Neerchal, and Jorge G. Morel (2017). An
    approximation to the information matrix of exponential family finite
    mixtures. Annals of the Institute of Statistical Mathematics, 69(2), 333-364.
-   [[preprint](https://andrewraim.github.io/downloads/doc/RaimEtAlAfimExpFam2014.pdf)]
+   [[preprint](https://andrewraim.github.io/download/doc/approx-fim-2017-preprint.pdf)]
    [[www](https://doi.org/10.1007/s10463-015-0542-9)].
 
 1. Derek S. Young, Andrew M. Raim, and Nancy R. Johnson (2017). Zero-inflated
@@ -100,7 +101,7 @@ Bibtex entries for the following are [here](bib/articles.qmd).
 1. Kimberly F. Sellers and Andrew Raim (2016). A flexible zero-inflated model
    to address data dispersion. Computational Statistics and Data Analysis, 99,
    68-80.
-   [[preprint](https://faculty.georgetown.edu/kfs7/MY%20PUBLICATIONS/SellersAndRaim2016CSDA.pdf)]
+   [[preprint](https://andrewraim.github.io/download/doc/zicmp-2016.pdf)]
    [[www](https://doi.org/10.1016/j.csda.2016.01.007)].
 
 1. Kofi Placid Adragni and Andrew M. Raim (2014). ldr: An R software package
@@ -111,14 +112,14 @@ Bibtex entries for the following are [here](bib/articles.qmd).
 1. Andrew M. Raim, Minglei Liu, Nagaraj K. Neerchal, and Jorge G. Morel (2014).
    On the method of approximate Fisher scoring for finite mixtures of
    multinomials. Statistical Methodology, 18, 115-130.
-   [[preprint](https://andrewraim.github.io/downloads/doc/RaimEtAlStamet2014.pdf)]
+   [[preprint](https://andrewraim.github.io/download/doc/approx-scoring-2014-preprint.pdf)]
    [[www](https://doi.org/10.1016/j.stamet.2013.10.002)].
 
 1. Andrew M. Raim, Matthias K. Gobbert, Nagaraj K. Neerchal, and Jorge G. Morel
    (2013). Maximum-likelihood estimation of the random-clumped multinomial
    model as a prototype problem for large-scale statistical computing. Journal
    of Statistical Computation and Simulation, 83(12), 2178-2194.
-   [[preprint](https://userpages.umbc.edu/~gobbert/papers/RaimEtAlJSCS2010.pdf)]
+   [[preprint](https://andrewraim.github.io/download/doc/parallel-rcm-2013.pdf)]
    [[www](https://doi.org/10.1080/00949655.2012.684095)].
 
 # Selected Reports, Proceedings, and Others
@@ -199,25 +200,25 @@ Bibtex entries for the following are [here](bib/reports.qmd).
    Introducing a Conway-Maxwell-multinomial distribution for flexible modeling
    of categorical data. In JSM Proceedings, Biometrics Section, pages 716-733,
    Alexandria, VA. American Statistical Association.
-   [[preprint](https://andrewraim.github.io/downloads/doc/MorrisRaimSellersJSM2018.pdf)].
+   [[preprint](https://andrewraim.github.io/download/doc/cmm-jsm-2018.pdf)].
 
 1. Andrew M. Raim, Scott H. Holan, Jonathan R. Bradley, and Christopher K.
    Wikle (2017). A model selection study for spatio-temporal change of support.
    In JSM Proceedings, Government Statistics Section, pages 1524-1540,
    Alexandria, VA. American Statistical Association.
-   [[preprint](https://andrewraim.github.io/downloads/doc/JSM2017-STCOS.pdf)].
+   [[preprint](https://andrewraim.github.io/download/doc/stcos-jsm-2017.pdf)].
 
 1. Krista Heim and Andrew M. Raim (2016). Predicting coverage error on the
    Master Address File using spatial modeling methods at the block level. In
    JSM Proceedings, Survey Research Methods Section, pages 1541-1555,
    Alexandria, VA. American Statistical Association.
-   [[preprint](https://andrewraim.github.io/downloads/doc/HeimRaimJSM2016.pdf)].
+   [[preprint](https://andrewraim.github.io/download/doc/nb-jsm-2016.pdf)].
 
 1. Andrew M. Raim (2016). Informing maintenance to the U.S. Census Bureau's
    Master Address File with statistical decision theory. In JSM Proceedings,
    Government Statistics Section, pages 648-659, Alexandria, VA. American
    Statistical Association.
-   [[preprint](https://andrewraim.github.io/downloads/doc/RaimJSM2016.pdf)].
+   [[preprint](https://andrewraim.github.io/download/doc/decision-jsm-2016.pdf)].
 
 1. Andrew M. Raim and Marissa N. Gargano (2015). Selection of predictors to
    model coverage errors in the Master Address File. Research Report Series:
@@ -229,26 +230,26 @@ Bibtex entries for the following are [here](bib/reports.qmd).
    (2015). Bayesian analysis of overdispersed binomial data using mixture link
    regression. In JSM Proceedings, Statistical Computing Section, pages
    2794-2808, Alexandria, VA, 2015. American Statistical Association.
-   [[preprint](https://andrewraim.github.io/downloads/doc/MixLinkJSM2015.pdf)].
+   [[preprint](https://andrewraim.github.io/download/doc/mixlink-app-jsm-2015.pdf)].
 
 1. Andrew M. Raim, Nagaraj K. Neerchal, and Jorge G. Morel (2015). Modeling
    overdispersion in R. Technical Report HPCF-2015-1. UMBC High Performance
    Computing Facility, University of Maryland, Baltimore County.
-   [[preprint](https://andrewraim.github.io/downloads/doc/OverdispersionModelsInR.pdf)]
+   [[preprint](https://andrewraim.github.io/download/doc/overdispersion-R.pdf)]
    [[github](http://github.com/andrewraim/OverdispersionModelsInR)].
 
 1. Andrew M. Raim (2014). Computational methods in finite mixtures using
    approximate information and regression linked to the mixture mean. Ph.D.
    Thesis, Department of Mathematics and Statistics, University of Maryland,
    Baltimore County.
-   [[pdf](https://andrewraim.github.io/downloads/doc/araim-thesis-20140425.pdf)]
+   [[pdf](https://andrewraim.github.io/download/doc/araim-thesis-20140425.pdf)]
    [[www](http://search.proquest.com/docview/1552496226)].
 
 1. Andrew M. Raim, Nagaraj K. Neerchal, and Jorge G. Morel (2014). Large
    cluster approximation to the finite mixture information matrix with an
    application to meta-analysis. In JSM Proceedings, Statistical Computing
    Section, pages 4025-4037, Alexandria, VA. American Statistical Association.
-   [[preprint](https://andrewraim.github.io/downloads/doc/ApproxFIMJSM2014.pdf)].
+   [[preprint](https://andrewraim.github.io/download/doc/approx-fim-jsm-2014.pdf)].
 
 1. Andrew M. Raim (2013). Introduction to distributed computing with pbdR at
    the UMBC High Performance Computing Facility.Technical Report HPCF-2013-2.
@@ -261,19 +262,19 @@ Bibtex entries for the following are [here](bib/reports.qmd).
    binomial data with regression linked to a finite mixture probability of
    success. In JSM Proceedings, Statistical Computing Section, pages 2760-2774,
    Alexandria, VA. American Statistical Association.
-   [[preprint](https://andrewraim.github.io/downloads/doc/RaimNeerchalJSM2013.pdf)].
+   [[preprint](https://andrewraim.github.io/download/doc/mixlink-jsm-2013.pdf)].
 
 1. Andrew M. Raim, Brandon E. Fleming, and Nagaraj K. Neerchal (2012). An
    analysis of categorical injury data using mixtures of multinomials. In JSM
    Proceedings, Statistical Computing Section, pages 2444-2458, Alexandria, VA.
    American Statistical Association.
-   [[preprint](https://andrewraim.github.io/downloads/doc/RaimFlemingNeerchalJSM2012.pdf)].
+   [[preprint](https://andrewraim.github.io/download/doc/mult-jsm-2012.pdf)].
 
 1. Andrew M. Raim and Matthias K. Gobbert (2010). Parallel performance studies
    for an elliptic test problem on the cluster tara. Technical Report
    HPCF-2010-2. UMBC High Performance Computing Facility, University of
    Maryland, Baltimore County.
-   [[preprint](https://andrewraim.github.io/downloads/doc/RaimGobbert2010Poisson.pdf)].
+   [[preprint](https://andrewraim.github.io/download/doc/elliptic-hpc-2010.pdf)].
 
 <!-- URLs -->
 [cpex2025]: https://www.census.gov/programs-surveys/decennial-census/decade/2020/planning-management/evaluate/eae/2020-experiment-spanish-speaking-enumerator-training.html

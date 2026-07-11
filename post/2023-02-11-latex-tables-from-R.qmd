@@ -146,3 +146,4 @@ print(out)
 We now have a Latex `table` environment - which is fairly human-readable - that
 can be copy/pasted into a Latex document, or even included programmatically
 using [Sweave](2022-06-27-knitr-latex.qmd).
+

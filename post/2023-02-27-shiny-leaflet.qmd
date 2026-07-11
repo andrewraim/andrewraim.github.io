@@ -10,6 +10,6 @@ One way to accomplish this is through [Shiny](https://shiny.rstudio.com) and [Le
 
 There are already a number of interesting examples on the web, but [here](https://github.com/andrewraim/shiny-leaflet-example) is something I put together.
 
-[![](/images/shiny-leaflet-example-thumb.png)](/images/shiny-leaflet-example.png)
+[![](/image/shiny-leaflet-example-thumb.png)](/image/shiny-leaflet-example.png)
 
 It displays counties in Maryland along with some randomly placed markers, and displays the count of markers within each county as a choropleth. Users can remove existing markers or add new ones, which in turn triggers the counts to be recomputed and the choropleth to be updated.

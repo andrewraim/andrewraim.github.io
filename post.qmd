@@ -1,6 +1,6 @@
 ---
 listing:
-  contents: posts
+  contents: post
   type: default
   categories: true
   sort: "date desc"

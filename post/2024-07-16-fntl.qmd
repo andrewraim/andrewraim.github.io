@@ -22,7 +22,7 @@ lambdas to `fntl`. Where possible, the `fntl` API utilizes methods exposed from
 the [R API][Rapi-url] so that the same numerical methods are used as in R. In
 cases where methods are not exposed from the R API, `fntl` implements methods
 that are intended to be comparable. A detailed guide to the `fntl` API is
-provided in the package vignette [@fntl2024].
+provided in the package vignette [@fntl-2024].
 
 `fntl` package
 
