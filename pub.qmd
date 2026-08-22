@@ -200,25 +200,25 @@ Bibtex entries for the following are [here](bib/reports.qmd).
    Introducing a Conway-Maxwell-multinomial distribution for flexible modeling
    of categorical data. In JSM Proceedings, Biometrics Section, pages 716-733,
    Alexandria, VA. American Statistical Association.
-   [[preprint](https://andrewraim.github.io/download/doc/cmm-jsm-2018.pdf)].
+   [[preprint](https://andrewraim.github.io/download/doc/jsm-cmm-2018.pdf)].
 
 1. Andrew M. Raim, Scott H. Holan, Jonathan R. Bradley, and Christopher K.
    Wikle (2017). A model selection study for spatio-temporal change of support.
    In JSM Proceedings, Government Statistics Section, pages 1524-1540,
    Alexandria, VA. American Statistical Association.
-   [[preprint](https://andrewraim.github.io/download/doc/stcos-jsm-2017.pdf)].
+   [[preprint](https://andrewraim.github.io/download/doc/jsm-stcos-2017.pdf)].
 
 1. Krista Heim and Andrew M. Raim (2016). Predicting coverage error on the
    Master Address File using spatial modeling methods at the block level. In
    JSM Proceedings, Survey Research Methods Section, pages 1541-1555,
    Alexandria, VA. American Statistical Association.
-   [[preprint](https://andrewraim.github.io/download/doc/nb-jsm-2016.pdf)].
+   [[preprint](https://andrewraim.github.io/download/doc/jsm-nb-2016.pdf)].
 
 1. Andrew M. Raim (2016). Informing maintenance to the U.S. Census Bureau's
    Master Address File with statistical decision theory. In JSM Proceedings,
    Government Statistics Section, pages 648-659, Alexandria, VA. American
    Statistical Association.
-   [[preprint](https://andrewraim.github.io/download/doc/decision-jsm-2016.pdf)].
+   [[preprint](https://andrewraim.github.io/download/doc/jsm-decision-2016.pdf)].
 
 1. Andrew M. Raim and Marissa N. Gargano (2015). Selection of predictors to
    model coverage errors in the Master Address File. Research Report Series:
@@ -230,7 +230,7 @@ Bibtex entries for the following are [here](bib/reports.qmd).
    (2015). Bayesian analysis of overdispersed binomial data using mixture link
    regression. In JSM Proceedings, Statistical Computing Section, pages
    2794-2808, Alexandria, VA, 2015. American Statistical Association.
-   [[preprint](https://andrewraim.github.io/download/doc/mixlink-app-jsm-2015.pdf)].
+   [[preprint](https://andrewraim.github.io/download/doc/jsm-mixlink-abberations-2015.pdf)].
 
 1. Andrew M. Raim, Nagaraj K. Neerchal, and Jorge G. Morel (2015). Modeling
    overdispersion in R. Technical Report HPCF-2015-1. UMBC High Performance
@@ -249,7 +249,7 @@ Bibtex entries for the following are [here](bib/reports.qmd).
    cluster approximation to the finite mixture information matrix with an
    application to meta-analysis. In JSM Proceedings, Statistical Computing
    Section, pages 4025-4037, Alexandria, VA. American Statistical Association.
-   [[preprint](https://andrewraim.github.io/download/doc/approx-fim-jsm-2014.pdf)].
+   [[preprint](https://andrewraim.github.io/download/doc/jsm-afim-2014.pdf)].
 
 1. Andrew M. Raim (2013). Introduction to distributed computing with pbdR at
    the UMBC High Performance Computing Facility.Technical Report HPCF-2013-2.
@@ -262,13 +262,13 @@ Bibtex entries for the following are [here](bib/reports.qmd).
    binomial data with regression linked to a finite mixture probability of
    success. In JSM Proceedings, Statistical Computing Section, pages 2760-2774,
    Alexandria, VA. American Statistical Association.
-   [[preprint](https://andrewraim.github.io/download/doc/mixlink-jsm-2013.pdf)].
+   [[preprint](https://andrewraim.github.io/download/doc/jsm-mixlink-2013.pdf)].
 
 1. Andrew M. Raim, Brandon E. Fleming, and Nagaraj K. Neerchal (2012). An
    analysis of categorical injury data using mixtures of multinomials. In JSM
    Proceedings, Statistical Computing Section, pages 2444-2458, Alexandria, VA.
    American Statistical Association.
-   [[preprint](https://andrewraim.github.io/download/doc/mult-jsm-2012.pdf)].
+   [[preprint](https://andrewraim.github.io/download/doc/jsm-mult-2012.pdf)].
 
 1. Andrew M. Raim and Matthias K. Gobbert (2010). Parallel performance studies
    for an elliptic test problem on the cluster tara. Technical Report
