@@ -230,7 +230,7 @@ Bibtex entries for the following are [here](bib/reports.qmd).
    (2015). Bayesian analysis of overdispersed binomial data using mixture link
    regression. In JSM Proceedings, Statistical Computing Section, pages
    2794-2808, Alexandria, VA, 2015. American Statistical Association.
-   [[preprint](https://andrewraim.github.io/download/doc/jsm-mixlink-abberations-2015.pdf)].
+   [[preprint](https://andrewraim.github.io/download/doc/jsm-abberations-2015.pdf)].
 
 1. Andrew M. Raim, Nagaraj K. Neerchal, and Jorge G. Morel (2015). Modeling
    overdispersion in R. Technical Report HPCF-2015-1. UMBC High Performance
