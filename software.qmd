@@ -101,9 +101,10 @@
   [[repo](https://github.com/andrewraim/bashrc)
   ]
 
-- `panfig`: a command line utility to facilitate compiling files with pandoc.
-  Group commonly used Pandoc options into configuration entries that can be
-  easily invoked by an alias (e.g., "slides").
+- `panfig`: a utility for [Pandoc](https://pandoc.org). Pandoc can be used to
+  produce formal documents (such as PDF and HTML) from markdown and other
+  lightweight text formats. This utility groups Pandoc command line options
+  into configurations that can be easily invoked by an alias (e.g., "slides").
   [[repo](https://github.com/andrewraim/panfig)
   ]
 
