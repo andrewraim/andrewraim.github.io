@@ -252,6 +252,10 @@ around, it can serve as an excellent platform for trying Linux.
   provide a Linux-like experience in Windows, especially through the command
   line. Graphical applications can also be used through [Xwin Server][xwin].
 
+- [WSL](https://learn.microsoft.com/en-us/windows/wsl) Windows Subsystem for
+  Linux (WSL) hosts a Linux enviroment within Windows. WSL 2 runs a complete
+  Linux distribution (including the kernel) via lightweight virtual machine.
+
 [deb-mini]: https://d-i.debian.org/daily-images/amd64/daily/netboot/
 [xwin]: https://darrengoossens.wordpress.com/2023/02/17/minimal-cygwin-install-to-use-as-an-x-server/
 
