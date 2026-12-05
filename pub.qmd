@@ -9,9 +9,9 @@ My ORCID is [0000-0002-4440-2330][orcid-url].
 # Manuscripts
 Bibtex entries for the following are [here](bib/manuscripts.qmd).
 
-1. Andrew M. Raim, Kyle M. Irimata, and James A. Livsey (2025+). Self-tuned
+1. Andrew M. Raim, Kyle M. Irimata, and James A. Livsey (20226+). Self-tuned
    Rejection sampling within Gibbs and a case study in small area estimation.
-   Under revision.
+   Accepted for publication in Survey Methodology.
    [[preprint](https://arxiv.org/abs/2509.17155)].
 
 1. Yi Huang, Karen Bandeen-Roche, Xiaoyu Dong, Andrew M. Raim, and Cunlin Wang
