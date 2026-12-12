@@ -14,8 +14,7 @@ contributions from - or developed entirely by - dedicated community members.
 These efforts have resulted in a vast selection of reliable, high quality, and
 readily-available software. 
 
-
-# Statistical and Scientific Computing
+# Statistical and Scientific Computing {#sec-statsci}
 
 ## The R Project
 
@@ -151,31 +150,6 @@ readily-available software.
   as diagrams and plots. Also see [PGF](https://ctan.org/pkg/pgf) and
   see [PGFPlots](https://ctan.org/pkg/pgfplots).
 
-# Collaboration
-
-- [Git](https://git-scm.com) Tool for source control management. Especially
-  suitable for text-oriented material such as source code.
-
-- [Codeberg](https://codeberg.org/) a free hosting service for Git projects
-  which is maintained by a non-profit organization in Berlin.
-
-- [Bitbucket](https://bitbucket.org),
-  [Github](https://github.com),
-  [GitLab](https://gitlab.com)
-  Paid services that host Git projects.
-  They each have a free tier with limited hosting of private projects and use
-  of [large file storage](https://git-lfs.com), but are a good option for
-  enlisting collaborators who do not otherwise have an account.
-
-- [Overleaf](https://www.overleaf.com) Collaboration environment for writing
-  Latex documents. Provides a browser-based editor, and also supports Git to
-  work outside of the editor.
-
-- [Box](https://www.box.com),
-  [DropBox](https://www.dropbox.com),
-  [Google Drive](https://drive.google.com)
-  Shared storage, for files other than source code
-
 # General Computing
 
 - [The GNU Project](https://www.gnu.org) hosts a number of open source software
@@ -198,6 +172,12 @@ readily-available software.
 
 - [The FreeBSD Project](https://www.freebsd.org) An open source Unix-based
   operating system that is not based on the Linux kernel.
+
+## Source Control Management
+
+[Git](https://git-scm.com) is the most popular tool for source control
+management. It is especially intended for plain-text material such as source
+code.
 
 ## Linux Distributions
 
@@ -283,9 +263,9 @@ but window managers generally seem to be intended for one or the other.
   fork of dwm that is non-suckless. Includes many features in the main code
   base and is highly configurable and extensible via Lua scripting.
 
-- [OXWM](https://ox-docs.vercel.app) A window manager for X11 inspired by dwm
+- [oxwm](https://ox-docs.vercel.app) A window manager for X11 inspired by dwm
   which is written in Rust. Like Awesome WM, it is non-suckless and configured
-  via Lua. OXWM is geared toward preserving the minimalist tiling experience
+  via Lua. oxwm is geared toward preserving the minimalist tiling experience
   of dwm, in contrast to Awesome, but also toward providing a sensible feature
   set that would require patches in dwm.
 
@@ -315,18 +295,10 @@ but window managers generally seem to be intended for one or the other.
 - [slock](https://tools.suckless.org/slock/) An extremely minimal suckless
   screen locking tool for X11.
 
-- [st](https://st.suckless.org) The suckless terminal emulator for X11.
-  Minimal and light on memory use but can be patched into a full-featured
-  terminal.
-
 - [dmenu](https://tools.suckless.org/dmenu) A suckless X11 menu tool.
   Can readily be leveraged in scripts to create user defined menus. Menus can
   be quickly traversed using a fuzzy search. Something similar can be
   accomplished on the command line with [fzf](https://github.com/junegunn/fzf).
-
-- [foot](https://codeberg.org/dnkl/foot) A lightweight but full-featured
-  terminal emulator for Wayland. Can be run as a daemon with clients to
-  save resources when using multiple instances.
 
 - [rofi](https://github.com/davatorium/rofi) A more sophisticated menu tool
   with support for both X11 and Wayland. Features a "dmenu emulation" mode
@@ -335,8 +307,36 @@ but window managers generally seem to be intended for one or the other.
 - [waybar](https://waybar.org) A highly customizable status bar for use with
   Wayland window managers.
 
+- [yad](https://github.com/v1cont/yad) Yet Another Dialog. A command line tool
+  to make windows with text and simple dialogs. Really useful for making quick
+  informative displays in a customized window manager.
+
 - [Awesome Wayland](https://github.com/rcalixte/awesome-wayland) A curated list
   of tools for Wayland.
+
+## Programming
+
+The following programming languages and utilities that have not been listed in
+@sec-statsci. I have experience with some of them; the rest are here because
+they are interesting or I have seen them used in many projects.
+
+Programming languages.
+
+- [Go](Go)
+- [Rust](Rust)
+- [Zig](Zig)
+- [Perl](Perl)
+
+Build tools.
+
+- [Make](Make)
+- [CMake](CMake)
+- [Meson](Meson)
+- [Ninja](Ninja)
+
+Documentation.
+
+- [Doxygen](Doxygen)
 
 ## Job Schedulers
 
@@ -375,13 +375,23 @@ jobs.
 
 - [GIMP](https://www.gimp.org) Image editing.
 
-- [VLC](https://www.videolan.org/vlc) a media player for audio and video.
+- [VLC](https://www.videolan.org/vlc) A media player for audio and video.
 
-- [Squeezelite](https://github.com/ralph-irving/squeezelite) A media streaming
-  daemon that can be used to play audio files, internet radio, and
-  other sources on a PC. Can be paired with
-  [Squeezer](https://github.com/nikclayton/android-squeezer)
-  to use an Android phone as a remote control.
+- [Guitarix](https://guitarix.org) Open source software to use a computer as a
+  guitar amp. Includes a selection of amp and effects models.
+
+- [Lyrion Music Server](https://lyrion.org) A headless music streaming server
+  that can be used to control music players on the network. It can play
+  internet radio, local audio files, and more. It can be controlled through an
+  internal HTTP page or a mobile app. Pairs well with SqueezeLite and Squeezer.
+
+- [SqueezeLite](https://github.com/ralph-irving/squeezelite) A headless audio
+  playing daemon. Set it up on a computer with speakers, headphones, or other
+  audio output to use it as a network music streamer.
+  
+- [Squeezer](https://github.com/nikclayton/android-squeezer) An Android app
+  that lets a mobile phone be used as a remote control for SqueezeLite. It can
+  switch between SqueezeLite servers if there are multiple on the network.
 
 - [termtosvg](https://nbedos.github.io/termtosvg/) Record a terminal session
   as an SVG animation. Useful for short compelling demonstrations of Linux
@@ -391,6 +401,45 @@ jobs.
 - [Screenkey](https://www.thregr.org/wavexx/software/screenkey/) Display your
   keystokes in real time as an animated banner; useful for demonstrations.
 
+## Terminals
+
+### Emulators
+
+- [Alacritty](https://alacritty.org) A modern terminal emulator with GPU
+  support. It can be run as a daemon with individual terminal instances as
+  clients.
+
+- [foot](https://codeberg.org/dnkl/foot) A lightweight but full-featured
+  terminal emulator for Wayland. Can be run as a daemon with clients to
+  save resources when using multiple instances.
+
+- [st](https://st.suckless.org) The suckless terminal emulator for X11.
+  Minimal and light on memory use but can be patched into a full-featured
+  terminal.
+
+### Multiplexers {#sec-multiplex}
+
+Set up persistent terminal sessions that you can detach from and reattach to.
+Sessions can contain multiple terminals organized into windows, tabs, or other
+arrangements. Useful for running a long interactive job on a server where you
+occasionally want to interact with it.
+
+- [GNU Screen](https://www.gnu.org/software/screen) A classic terminal
+  multiplexer. Might be available on some systems where tmux is not.
+
+- [tmux](https://github.com/tmux/tmux/wiki) A popular multiplexer in the Linux
+  community that can be heavily customized. Can be extended with
+  [plugins][tmux-plug] such as the esteemed [Catppuccin][tmux-cat] theme. 
+  Here is a [guide][tmux-tony] and accompanying [video][tmux-tony-yt] on
+  getting started.  Here is a [cheat sheet][tmux-ch] with some useful commands
+  and keybindings.
+
+[tmux-cat]: https://github.com/catppuccin/tmux
+[tmux-ch]: https://gist.github.com/MohamedAlaa/2961058
+[tmux-plug]: https://github.com/tmux-plugins
+[tmux-tony]: https://www.tonybtw.com/tutorial/tmux/
+[tmux-tony-yt]: https://youtu.be/XivdyrFCV4M
+
 ## Web Browsers
 
 - [Firefox](https://www.mozilla.org/en-US/firefox) A popular open source web
@@ -398,8 +447,9 @@ jobs.
   address criticisms of the primary Mozilla project.
 
 - [Chromium](https://www.chromium.org) The open source web browser on which
-  [Google Chrome](https://www.google.com/chrome) and Microsoft Edge are based.
-  [Brave][brave] is a variant of Chromium that focuses on privacy.
+  [Google Chrome](https://www.google.com/chrome) and [Microsoft Edge][edge] are
+  based. [Brave][brave] and [Helium][helium] are open source variants of
+  Chromium that especially focus on privacy and simplicity.
 
 - [qutebrowser](https://qutebrowser.org) A minimalist open source web browser
   which is primary controlled by the keyboard. Uses Vim-style keybindings.
@@ -407,7 +457,8 @@ jobs.
 [brave]: https://brave.com
 [librewolf]: https://librewolf.net
 [icecat]: https://icecatbrowser.org
-[vanadium]: https://vanadium.github.io
+[edge]: https://explore.microsoft.com/en-us/edge
+[helium]: https://helium.computer
 
 ## Virtual Machines
 
@@ -436,7 +487,7 @@ jobs.
   Mermaid code chunks are supported in
   [Quarto](https://quarto.org/docs/authoring/diagrams.html).
 
-## Other
+## KVM Control
 
 - [Synergy](https://symless.com/synergy) Control multiple computers using a
   single mouse and keyboard. Computers may be different architectures running
@@ -522,29 +573,6 @@ tedious tasks and implement useful tools.
 [oh-my-bash]: https://github.com/ohmybash/oh-my-bash
 [oh-my-zsh]: https://ohmyz.sh
 
-## Terminal Multiplexers {#sec-multiplex}
-
-Set up persistent terminal sessions that you can detach from and reattach to.
-Sessions can contain multiple terminals organized into windows, tabs, or other
-arrangements. Useful for running a long interactive job on a server where you
-occasionally want to interact with it.
-
-- [GNU Screen](https://www.gnu.org/software/screen) A classic terminal
-  multiplexer. Might be available on some systems where tmux is not.
-
-- [tmux](https://github.com/tmux/tmux/wiki) A popular multiplexer in the Linux
-  community that can be heavily customized. Can be extended with
-  [plugins][tmux-plug] such as the esteemed [Catppuccin][tmux-cat] theme. 
-  Here is a [guide][tmux-tony] and accompanying [video][tmux-tony-yt] on
-  getting started.  Here is a [cheat sheet][tmux-ch] with some useful commands
-  and keybindings.
-
-[tmux-cat]: https://github.com/catppuccin/tmux
-[tmux-ch]: https://gist.github.com/MohamedAlaa/2961058
-[tmux-plug]: https://github.com/tmux-plugins
-[tmux-tony]: https://www.tonybtw.com/tutorial/tmux/
-[tmux-tony-yt]: https://youtu.be/XivdyrFCV4M
-
 ## Email
 
 - [Mutt](http://www.mutt.org) A classic email client for the terminal that is
@@ -570,6 +598,8 @@ occasionally want to interact with it.
 
 - [F-Droid](https://f-droid.org/en) A repository of open source apps for
   Android.
+
+[vanadium]: https://vanadium.github.io
 
 ## YouTube Channels
 
@@ -609,12 +639,69 @@ open source software, minimalism, customization, and scripting.
 
 [ncsa]: https://www.ncsa.illinois.edu/research/project-highlights/ncsa-mosaic
 
-# Content
+# Web Services
+
+## Source Control Management
+
+The following are paid services that host Git projects. They each have a free
+tier with limited hosting of private projects and use of
+[large file storage](https://git-lfs.com), but are a good option for enlisting
+collaborators who do not otherwise have an account.
+
+- [Bitbucket](https://bitbucket.org)
+- [Github](https://github.com)
+- [GitLab](https://gitlab.com)
+
+[Codeberg](https://codeberg.org/) is a free hosting service for Git projects
+which is maintained by a non-profit organization in Berlin.
+
+## Document Authoring
+
+- [ArXiv](https://arxiv.org) is an open access archive for academic articles,
+  originally hosted by Cornell and now hosted by a nonprofit corporation. It
+  is often used by researchers to host preprints of articles they have
+  submitted to journals for peer review.
+
+- [Overleaf](https://www.overleaf.com) is a collaborative environment for writing
+  Latex documents. Provides a browser-based editor, and also supports Git to
+  work outside of the editor.
+
+- [PubMed Central](https://pmc.ncbi.nlm.nih.gov) is an open access archive for
+  academic articles hosted by U.S. National Library of Medicine. It is
+  especially geared toward biomedical and life sciences.
+
+- [Zenodo](https://zenodo.org) is an open access archive for academic articles,
+  datasets, software, and other materials. It is hosted by CERN and OpenAIRE.
+  It can be used to host supplemental files for published articles.
+
+- [Zotero](https://www.zotero.org) is a free service for curating bibliographic
+  data. Collections of references can be organized by project or topic. Groups
+  can be created to facilitate sharing. Some document storage is provided with
+  the free account and additional storage can be purchased. Self-hosting is
+  also possible.
+
+## Cloud Storage
+
+Shared storage, for files other than source code.
+
+- [Box](https://www.box.com)
+
+- [DropBox](https://www.dropbox.com)
+
+- [Google Drive](https://drive.google.com)
+
+## Digital Media
 
 - [Internet Archive](https://archive.org) An extensive non-profit digital
   library of texts, movies, software, music, and more.
 
-# Professional Associations
+- [Hoopla](https://www.hoopladigital.com) Streaming service supported by public
+  and academic libraries.
+
+- [Kanopy](https://www.kanopy.com) Streaming service supported by public
+  and academic libraries.
+
+## Professional Associations
 
 - [ASA](https://www.amstat.org) American Statistical Association
 
@@ -622,7 +709,7 @@ open source software, minimalism, customization, and scripting.
 
 - [SSC](https://www.ssc.ca) Statistical Society of Canada
 
-# U.S. Census Bureau
+## U.S. Census Bureau
 
 - [Center for Statistical Research and Methodology][csrm]
   Information about the center and technical reports.
@@ -648,7 +735,7 @@ open source software, minimalism, customization, and scripting.
 [census-data]: https://www.census.gov/programs-surveys/decennial-census/decade/2020/planning-management/release/about-2020-data-products.html
 [fedreg-uscb]: https://www.federalregister.gov/agencies/census-bureau
 
-# More Official Statistics
+## More Official Statistics
 
 - [Federal Committee on Statistical Methodology](https://statspolicy.gov/FCSM/)
 
@@ -658,7 +745,7 @@ open source software, minimalism, customization, and scripting.
 
 - [U.S. Bureau of Labor Statistics](https://www.bls.gov)
 
-# University of Maryland, Baltimore County
+## University of Maryland, Baltimore County
 
 - [MATH & STAT](https://mathstat.umbc.edu) Department of Mathematics and
   Statistics
@@ -672,4 +759,12 @@ open source software, minimalism, customization, and scripting.
   High Performance Computing
 
 - [CIRC](https://www.umbc.edu/circ) Center for Interdisciplinary Consulting
+
+## Domain Names
+
+- [Cloudflare](https://www.cloudflare.com) TBD
+
+- [DuckDNS](https://www.duckdns.org) TBD
+
+- [No-IP](https://www.noip.com/) TBD
 
