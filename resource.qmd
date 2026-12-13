@@ -123,13 +123,19 @@ readily-available software.
 
 # Document Authoring
 
-- [Latex](https://www.latex-project.org) System for preparing high quality
-  documents. Especially useful for typsetting mathematics. A large selection
-  of contributed packages is available on [CTAN](https://ctan.org).
+- [Beamer](https://ctan.org/pkg/beamer) Package for making slides with Latex.
 
 - [BibTeX](https://www.bibtex.org) System for managing references with Latex.
   Store references in a format-agnostic database file and render them to
   whichever format is needed when making citations.
+
+- [Latex](https://www.latex-project.org) System for preparing high quality
+  documents. Especially useful for typsetting mathematics. A large selection
+  of contributed packages is available on [CTAN](https://ctan.org).
+
+- [Pandoc](https://pandoc.org) Convert documents written in markup language to
+  another markup language or to rendered documents. For example, a Markdown
+  document can be rendered to a PDF, HTML page, or Unix man page.
 
 - [Quarto](https://quarto.org) System for preparing articles, websites,
   books, and other documents with markdown and embedded R, Python, or Julia
@@ -137,18 +143,37 @@ readily-available software.
   documents are compiled to facilitate reproducibility. Supports embedded Latex
   for typesetting math, BibTeX for references, and many other conveniences.
 
-- [Beamer](https://ctan.org/pkg/beamer) Package for making slides with Latex.
+- [TeXstudio](https://www.texstudio.org) IDE for authoring Latex documents.
+
+- [Tikz](https://tikz.net) Extensive Latex package for technical graphics such
+  as diagrams and plots. Also see [PGF](https://ctan.org/pkg/pgf) and
+  see [PGFPlots](https://ctan.org/pkg/pgfplots).
 
 - [UMBCposter](https://www.math.umbc.edu/~rouben/umbcposter) A Latex package
   for making posters. Developed and maintained by Dr. Rouben Rostamian at UMBC.
   Some alternatives are [beamerposter](https://ctan.org/pkg/beamerposter) and
   [tikzposter](https://ctan.org/pkg/tikzposter).
 
-- [TeXstudio](https://www.texstudio.org) IDE for authoring Latex documents.
+# Source Control Management
 
-- [Tikz](https://tikz.net) Extensive Latex package for technical graphics such
-  as diagrams and plots. Also see [PGF](https://ctan.org/pkg/pgf) and
-  see [PGFPlots](https://ctan.org/pkg/pgfplots).
+I encourage you to incorporate source control management (SCM) into your
+workflow if you do not already. Although it is especially intended for
+collaborating with a team on source code projects, it can be applied to any
+individual projects that focus on plain text. This includes Latex documents,
+Markdown notes, and code for data analyses or simulations. SCM tracks the
+history of changes to your project files, which can be browsed or rewound if
+necessary. It is also useful if you work on multiple computers, to ensure the
+same versions of files are on all computers. SCM services (see @sec-services-scm
+can be used to host important projects to avoid losing work to a computer
+failure.
+
+[Git](https://git-scm.com) is the most popular tool for source control
+management. Some alternatives are
+[Mercurial](https://www.mercurial-scm.org),
+[Subversion](https://subversion.apache.org),
+and the classic
+[CVS](https://cvs.nongnu.org),
+but I would stick with Git unless you have a need to look elsewhere.
 
 # General Computing
 
@@ -172,12 +197,6 @@ readily-available software.
 
 - [The FreeBSD Project](https://www.freebsd.org) An open source Unix-based
   operating system that is not based on the Linux kernel.
-
-## Source Control Management
-
-[Git](https://git-scm.com) is the most popular tool for source control
-management. It is especially intended for plain-text material such as source
-code.
 
 ## Linux Distributions
 
@@ -255,26 +274,15 @@ but window managers generally seem to be intended for one or the other.
 
 ### Window Managers
 
-- [dwm](https://dwm.suckless.org) A suckless tiling window manager for X11. Has
-  inspired - or been used as a basis for - a number of other tiling window
-  managers.
-
 - [Awesome WM](https://awesomewm.org) A window manager for X11 started as a
   fork of dwm that is non-suckless. Includes many features in the main code
   base and is highly configurable and extensible via Lua scripting.
 
-- [oxwm](https://ox-docs.vercel.app) A window manager for X11 inspired by dwm
-  which is written in Rust. Like Awesome WM, it is non-suckless and configured
-  via Lua. oxwm is geared toward preserving the minimalist tiling experience
-  of dwm, in contrast to Awesome, but also toward providing a sensible feature
-  set that would require patches in dwm.
-
-- [Xmonad](https://xmonad.org) Another non-suckless window manager for X11 
-  which was inspired by dwm. Highly regarded in the online Linux community. Is
-  written in the functional language Haskell; configuration is also done via
-  Haskell.
-
 - [dwl](https://codeberg.org/dwl) A port of dwm for Wayland.
+
+- [dwm](https://dwm.suckless.org) A suckless tiling window manager for X11. Has
+  inspired - or been used as a basis for - a number of other tiling window
+  managers.
 
 - [Niri](https://yalter.github.io/niri) A scrolling window manager for Wayland
   that supports some aspects of tiling. I find this one to be very natural and
@@ -283,11 +291,42 @@ but window managers generally seem to be intended for one or the other.
   screen at a time. Users can navigate within and between workspaces, and
   dynamically rearrange the layout as desired.
 
+- [Openbox](https://openbox.org) A lightweight floating window manager. Pairs
+  well with the [tint2](https://github.com/semplice/tint2) status bar.
+
+- [oxwm](https://ox-docs.vercel.app) A window manager for X11 inspired by dwm
+  which is written in Rust. Like Awesome WM, it is non-suckless and configured
+  via Lua. oxwm is geared toward preserving the minimalist tiling experience
+  of dwm, in contrast to Awesome, but also toward providing a sensible feature
+  set that would require patches in dwm.
+
 - [Xfce](https://www.xfce.org) A desktop enviroment that is fully featured and
   intuitive while remaining relatively light on system resources. Is visually
   pleasing (subjectively) while avoiding unnecessary graphical effects.
 
+- [Xmonad](https://xmonad.org) Another non-suckless window manager for X11 
+  which was inspired by dwm. Highly regarded in the online Linux community. Is
+  written in the functional language Haskell; configuration is also done via
+  Haskell.
+
 ### Supporting Tools
+
+- [Awesome Wayland](https://github.com/rcalixte/awesome-wayland) A curated list
+  of tools for Wayland.
+
+- [dmenu](https://tools.suckless.org/dmenu) A suckless X11 menu tool.
+  Can readily be leveraged in scripts to create user defined menus. Menus can
+  be quickly traversed using a fuzzy search. Something similar can be
+  accomplished on the command line with [fzf](https://github.com/junegunn/fzf).
+
+- [Nerdfonts](https://www.nerdfonts.com) A collection of high quality open
+  source fonts for programmers and enthusiasts. Includes a number of unicode
+  [glyphs](https://nerdfonts.ytyng.com) which can be used as icons in DIY user
+  interfaces.
+
+- [rofi](https://github.com/davatorium/rofi) A more sophisticated menu tool
+  with support for both X11 and Wayland. Features a "dmenu emulation" mode
+  allowing it to be used as a drop-in replacement for dmenu.
 
 - [slstatus](https://tools.suckless.org/slstatus) A suckless status bar for X11.
   Pairs well with dwm for a suckless DIY setup.
@@ -295,43 +334,37 @@ but window managers generally seem to be intended for one or the other.
 - [slock](https://tools.suckless.org/slock/) An extremely minimal suckless
   screen locking tool for X11.
 
-- [dmenu](https://tools.suckless.org/dmenu) A suckless X11 menu tool.
-  Can readily be leveraged in scripts to create user defined menus. Menus can
-  be quickly traversed using a fuzzy search. Something similar can be
-  accomplished on the command line with [fzf](https://github.com/junegunn/fzf).
-
-- [rofi](https://github.com/davatorium/rofi) A more sophisticated menu tool
-  with support for both X11 and Wayland. Features a "dmenu emulation" mode
-  allowing it to be used as a drop-in replacement for dmenu.
-
 - [waybar](https://waybar.org) A highly customizable status bar for use with
   Wayland window managers.
 
 - [yad](https://github.com/v1cont/yad) Yet Another Dialog. A command line tool
   to make windows with text and simple dialogs. Really useful for making quick
-  informative displays in a customized window manager.
-
-- [Awesome Wayland](https://github.com/rcalixte/awesome-wayland) A curated list
-  of tools for Wayland.
+  informative displays in a customized window manager. 
 
 ## Programming
 
 The following programming languages and utilities that have not been listed in
 @sec-statsci. I have experience with some of them; the rest are here because
-they are interesting or I have seen them used in many projects.
+I thought they were interesting or have noticed them used in projects.
 
 Programming languages.
 
 - [Go](Go)
+
 - [Rust](Rust)
+
 - [Zig](Zig)
+
 - [Perl](Perl)
 
 Build tools.
 
 - [Make](Make)
+
 - [CMake](CMake)
+
 - [Meson](Meson)
+
 - [Ninja](Ninja)
 
 Documentation.
@@ -360,46 +393,49 @@ jobs.
 
 [worker]: https://github.com/andrewraim/worker
 
-
 ## Multimedia
-
-- [OBS Studio](https://obsproject.com) Capture your PC's display, audio, and
-  video for recording or streaming.
 
 - [Audacity](https://www.audacityteam.org) Audio recording, editing, and
   processing.
 
 - [Flowblade](https://jliljebl.github.io/flowblade) Video editing.
 
-- [Kdenlive](https://kdenlive.org) Video editing.
-
 - [GIMP](https://www.gimp.org) Image editing.
-
-- [VLC](https://www.videolan.org/vlc) A media player for audio and video.
 
 - [Guitarix](https://guitarix.org) Open source software to use a computer as a
   guitar amp. Includes a selection of amp and effects models.
+
+- [Kdenlive](https://kdenlive.org) Video editing.
 
 - [Lyrion Music Server](https://lyrion.org) A headless music streaming server
   that can be used to control music players on the network. It can play
   internet radio, local audio files, and more. It can be controlled through an
   internal HTTP page or a mobile app. Pairs well with SqueezeLite and Squeezer.
 
-- [SqueezeLite](https://github.com/ralph-irving/squeezelite) A headless audio
-  playing daemon. Set it up on a computer with speakers, headphones, or other
-  audio output to use it as a network music streamer.
+- [MiniDLNA](https://minidlna.com) The DLNA protocol allows sharing of media
+  files (photos, videos, and audio) seamlessly among devices on your internal
+  network.  MiniDLNA is an easy to use DLNA server.
   
+- [OBS Studio](https://obsproject.com) Capture your PC's display, audio, and
+  video for recording or streaming.
+
+- [Screenkey](https://www.thregr.org/wavexx/software/screenkey/) Display your
+  keystokes in real time as an animated banner; useful for demonstrations.
+
 - [Squeezer](https://github.com/nikclayton/android-squeezer) An Android app
   that lets a mobile phone be used as a remote control for SqueezeLite. It can
   switch between SqueezeLite servers if there are multiple on the network.
+
+- [SqueezeLite](https://github.com/ralph-irving/squeezelite) A headless audio
+  playing daemon. Set it up on a computer with speakers, headphones, or other
+  audio output to use it as a network music streamer.
 
 - [termtosvg](https://nbedos.github.io/termtosvg/) Record a terminal session
   as an SVG animation. Useful for short compelling demonstrations of Linux
   tools. Animation files take relatively little space and can be embedded on
   a website.
 
-- [Screenkey](https://www.thregr.org/wavexx/software/screenkey/) Display your
-  keystokes in real time as an animated banner; useful for demonstrations.
+- [VLC](https://www.videolan.org/vlc) A media player for audio and video.
 
 ## Terminals
 
@@ -440,6 +476,18 @@ occasionally want to interact with it.
 [tmux-tony]: https://www.tonybtw.com/tutorial/tmux/
 [tmux-tony-yt]: https://youtu.be/XivdyrFCV4M
 
+## Password Managers
+
+[pass][pass] is a command line tool to store and retrieve passwords and other
+sensitive information. Encryption is based on [GPG](https://www.gnupg.org). The
+password store is integrated with Git to faciliate self-hosting. Useful add-ons
+are available, including [pass-otp][potp] to store and use one-time-password
+(OTP) tokens, and [qtpass][qtp] if you prefer a graphical interface.
+
+[pass]: https://www.passwordstore.org
+[potp]: https://github.com/pass-extension/pass-otp#readme
+[qtp]: https://qtpass.org
+
 ## Web Browsers
 
 - [Firefox](https://www.mozilla.org/en-US/firefox) A popular open source web
@@ -462,9 +510,18 @@ occasionally want to interact with it.
 
 ## Virtual Machines
 
+- [Docker](https://www.docker.com) Packages services into "containers". These
+  are portable and relatively easier to work with than setting up the
+  individual components directly on your system. For example, [here][dwb] is a
+  container for R Studio Workbench, a cloud development environment by Posit
+  for data science. See [Docker Hub](https://hub.docker.com) for many other
+  offerings.
+
 - [Virtual Machine Manager](https://virt-manager.org) An application to run and
   manage virtual machines. Uses the [libvirt](https://libvirt.org/)
   virtualization API. Both of these are open source.
+
+[dwb]: https://hub.docker.com/r/posit/workbench
 
 ## Handwritten Notes
 
@@ -493,6 +550,11 @@ occasionally want to interact with it.
   single mouse and keyboard. Computers may be different architectures running
   different OSes. Commercial software by Symless based on their open source
   project [Deskflow](https://github.com/deskflow/deskflow).
+
+- [mouseless](https://github.com/jbensmann/mouseless) An open source project
+  that lets you bind mouse movements and clicks to your keyboard. One useful
+  application is to control a computer from a couch with only a wireless
+  keyboard.
 
 ## Text Editors
 
@@ -575,10 +637,6 @@ tedious tasks and implement useful tools.
 
 ## Email
 
-- [Mutt](http://www.mutt.org) A classic email client for the terminal that is
-  still used by terminal enthusiasts. Also see [NeoMutt](https://neomutt.org)
-  which is a fork of Mutt that supports additional features.
-
 - [Aerc](https://aerc-mail.org) A recently developed email client for the
   terminal that attempts to improve upon Mutt/NeoMutt. For example, uses tabs
   so that composed messages and other functions display in a common interface.
@@ -586,43 +644,11 @@ tedious tasks and implement useful tools.
 - [Alpine](https://alpineapp.email) The successor of [Pine](pine) which was
   another widely used email client for the terminal.
 
+- [Mutt](http://www.mutt.org) A classic email client for the terminal that is
+  still used by terminal enthusiasts. Also see [NeoMutt](https://neomutt.org)
+  which is a fork of Mutt that supports additional features.
+
 [pine]: https://web.archive.org/web/20190328145000/http://www.washington.edu/pine
-
-## Mobile
-
-- [Graphene OS](https://grapheneos.org) is a community-maintained variant of
-  Android OS which is focused on privacy and security. It is compatible with
-  many Android apps and can run a sandboxed version of Google Play services.
-
-- [Vanadium][vanadium] A variant of Chromium for Android.
-
-- [F-Droid](https://f-droid.org/en) A repository of open source apps for
-  Android.
-
-[vanadium]: https://vanadium.github.io
-
-## YouTube Channels
-
-Here are some of the many computing-oriented channels on YouTube that I found
-especially informative or inspiring. These are most Linux-oriented and focus on
-open source software, minimalism, customization, and scripting.
-
-- [Bread on Penguins](https://www.youtube.com/@BreadOnPenguins)
-
-- [Brodie Robertson](https://www.youtube.com/@BrodieRobertson)
-
-- [Distro Tube](https://www.youtube.com/@DistroTube)
-
-- [Explaining Computers](https://www.youtube.com/@ExplainingComputers) Content
-  covers not only Linux but also hobbyist projects involving devices like the
-  Raspberry Pi.
-
-- [Luke Smith](https://www.youtube.com/@LukeSmithxyz) Seems to have shifted
-  from Linux-oriented content; see videos from 2023 and earlier for that
-  material.
-
-- [Tony BTW](https://www.youtube.com/@tony-btw) Well executed Linux-oriented
-  tutorials that are easy to follow.
 
 ## Nostaglia
 
@@ -639,9 +665,55 @@ open source software, minimalism, customization, and scripting.
 
 [ncsa]: https://www.ncsa.illinois.edu/research/project-highlights/ncsa-mosaic
 
-# Web Services
+## Games
 
-## Source Control Management
+An emulator is a program that mimics a video game system so that its games can
+run on a standard computer. Such projects exist for almost every classic system
+including NES, Genesis, and Playstation. In some cases, many emulators are
+available for the same system. See [Emulation General Wiki][egw] for some
+examples.
+
+[egw]: https://emulation.gametechwiki.com/index.php/List_of_recommended_emulators
+
+The following are front-ends for for emulators. These provide a nice interface
+for navigating and using them.
+
+- [Emulation Station](https://github.com/aloshi/EmulationStation)
+
+- [RetroArch](https://www.retroarch.com)
+
+USB gamepads can be configured with the programs above. They can also be used
+as general pointing devices as a mouse or trackpad replacement. One program
+that facilitates this is [AntiMicroX](amx).
+
+[amx]: https://github.com/AntiMicroX/antimicrox
+
+## WWW
+
+- [Caddy](https://caddyserver.com) A web server that is very easy to set up and
+  start using.
+
+- [dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html) Assign hostnames to
+  computers in your internal network so you don't need to memorize their IP
+  addresses.
+
+
+# Mobile
+
+- [Graphene OS](https://grapheneos.org) is a community-maintained variant of
+  Android OS which is focused on privacy and security. It is compatible with
+  many Android apps and can run a sandboxed version of Google Play services.
+
+- [Vanadium][vanadium] A variant of Chromium for Android.
+
+- [F-Droid](https://f-droid.org/en) A repository of open source apps for
+  Android.
+
+[vanadium]: https://vanadium.github.io
+
+# On the Web
+
+## Source Control Management {#sec-services-scm}
 
 The following are paid services that host Git projects. They each have a free
 tier with limited hosting of private projects and use of
@@ -700,6 +772,35 @@ Shared storage, for files other than source code.
 
 - [Kanopy](https://www.kanopy.com) Streaming service supported by public
   and academic libraries.
+
+## YouTube
+
+It's very easy to waste time on [YouTube][yt], but there is also a huge amount
+of useful, informative, inspiring content. 
+
+There is an enthusiastic community of computing-oriented channels on YouTube.
+They are most Linux-oriented and focus on open source software, minimalism,
+customization, and scripting. Here are some that I noted down.
+
+- [Bread on Penguins](https://www.youtube.com/@BreadOnPenguins)
+
+- [Brodie Robertson](https://www.youtube.com/@BrodieRobertson)
+
+- [Distro Tube](https://www.youtube.com/@DistroTube)
+
+- [Explaining Computers](https://www.youtube.com/@ExplainingComputers) Content
+  covers not only Linux but also hobbyist projects involving devices like the
+  [Raspberry Pi](https://www.raspberrypi.com).
+
+- [Gotbletu](https://www.youtube.com/@gotbletu)
+
+- [Luke Smith](https://www.youtube.com/@LukeSmithxyz) His videos from 2023 and
+  earlier focused on Linux and open source software.
+
+- [Tony Btw](https://www.youtube.com/@tony-btw) Well executed Linux-oriented
+  tutorials that are relatively easy to follow.
+
+[yt]: https://www.youtube.com
 
 ## Professional Associations
 
@@ -762,9 +863,21 @@ Shared storage, for files other than source code.
 
 ## Domain Names
 
-- [Cloudflare](https://www.cloudflare.com) TBD
+A domain name is necessary if you want to access your computer remotely and not
+have to memorize its IP address. Furthermore, the IP address can be changed
+periodically by your internet service provider. DDNS services dynamically remap
+your IP address to a static hostname. It is also possible to purchase a
+complete domain name; prestigious extensions such as `yourname.com` can run
+thousands of dollars per year, but more obscure ones can be obtained for just a
+few dollars per year.
 
-- [DuckDNS](https://www.duckdns.org) TBD
+- [Cloudflare](https://www.cloudflare.com) DNS registration and many other
+  services for hosting on the web.
 
-- [No-IP](https://www.noip.com/) TBD
+- [DuckDNS](https://www.duckdns.org) A simple DDNS service maintained by a
+  few guys and offered for free.
+
+- [No-IP](https://www.noip.com) Offers free and paid DDNS, and other DNS
+  services. The free tier of DDNS requires periodic re-confirmation to avoid
+  deletion of the reserved hostname.
 
