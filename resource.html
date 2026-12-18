@@ -113,14 +113,14 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#introduction" id="toc-introduction" class="nav-link active" data-scroll-target="#introduction">Introduction</a></li>
-  <li><a href="#statistical-and-scientific-computing" id="toc-statistical-and-scientific-computing" class="nav-link" data-scroll-target="#statistical-and-scientific-computing"><span class="header-section-number">1</span> Statistical and Scientific Computing</a>
+  <li><a href="#sec-statsci" id="toc-sec-statsci" class="nav-link" data-scroll-target="#sec-statsci"><span class="header-section-number">1</span> Statistical and Scientific Computing</a>
   <ul class="collapse">
   <li><a href="#the-r-project" id="toc-the-r-project" class="nav-link" data-scroll-target="#the-r-project"><span class="header-section-number">1.1</span> The R Project</a></li>
   <li><a href="#other-platforms" id="toc-other-platforms" class="nav-link" data-scroll-target="#other-platforms"><span class="header-section-number">1.2</span> Other Platforms</a></li>
   <li><a href="#software-libraries" id="toc-software-libraries" class="nav-link" data-scroll-target="#software-libraries"><span class="header-section-number">1.3</span> Software Libraries</a></li>
   </ul></li>
   <li><a href="#document-authoring" id="toc-document-authoring" class="nav-link" data-scroll-target="#document-authoring"><span class="header-section-number">2</span> Document Authoring</a></li>
-  <li><a href="#collaboration" id="toc-collaboration" class="nav-link" data-scroll-target="#collaboration"><span class="header-section-number">3</span> Collaboration</a></li>
+  <li><a href="#source-control-management" id="toc-source-control-management" class="nav-link" data-scroll-target="#source-control-management"><span class="header-section-number">3</span> Source Control Management</a></li>
   <li><a href="#general-computing" id="toc-general-computing" class="nav-link" data-scroll-target="#general-computing"><span class="header-section-number">4</span> General Computing</a>
   <ul class="collapse">
   <li><a href="#linux-distributions" id="toc-linux-distributions" class="nav-link" data-scroll-target="#linux-distributions"><span class="header-section-number">4.1</span> Linux Distributions</a></li>
@@ -129,27 +129,42 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#window-managers" id="toc-window-managers" class="nav-link" data-scroll-target="#window-managers"><span class="header-section-number">4.2.1</span> Window Managers</a></li>
   <li><a href="#supporting-tools" id="toc-supporting-tools" class="nav-link" data-scroll-target="#supporting-tools"><span class="header-section-number">4.2.2</span> Supporting Tools</a></li>
   </ul></li>
-  <li><a href="#job-schedulers" id="toc-job-schedulers" class="nav-link" data-scroll-target="#job-schedulers"><span class="header-section-number">4.3</span> Job Schedulers</a></li>
-  <li><a href="#multimedia" id="toc-multimedia" class="nav-link" data-scroll-target="#multimedia"><span class="header-section-number">4.4</span> Multimedia</a></li>
-  <li><a href="#web-browsers" id="toc-web-browsers" class="nav-link" data-scroll-target="#web-browsers"><span class="header-section-number">4.5</span> Web Browsers</a></li>
-  <li><a href="#virtual-machines" id="toc-virtual-machines" class="nav-link" data-scroll-target="#virtual-machines"><span class="header-section-number">4.6</span> Virtual Machines</a></li>
-  <li><a href="#handwritten-notes" id="toc-handwritten-notes" class="nav-link" data-scroll-target="#handwritten-notes"><span class="header-section-number">4.7</span> Handwritten Notes</a></li>
-  <li><a href="#diagrams" id="toc-diagrams" class="nav-link" data-scroll-target="#diagrams"><span class="header-section-number">4.8</span> Diagrams</a></li>
-  <li><a href="#other" id="toc-other" class="nav-link" data-scroll-target="#other"><span class="header-section-number">4.9</span> Other</a></li>
-  <li><a href="#text-editors" id="toc-text-editors" class="nav-link" data-scroll-target="#text-editors"><span class="header-section-number">4.10</span> Text Editors</a></li>
-  <li><a href="#pdf-viewers" id="toc-pdf-viewers" class="nav-link" data-scroll-target="#pdf-viewers"><span class="header-section-number">4.11</span> PDF Viewers</a></li>
-  <li><a href="#shells" id="toc-shells" class="nav-link" data-scroll-target="#shells"><span class="header-section-number">4.12</span> Shells</a></li>
-  <li><a href="#sec-multiplex" id="toc-sec-multiplex" class="nav-link" data-scroll-target="#sec-multiplex"><span class="header-section-number">4.13</span> Terminal Multiplexers</a></li>
-  <li><a href="#email" id="toc-email" class="nav-link" data-scroll-target="#email"><span class="header-section-number">4.14</span> Email</a></li>
-  <li><a href="#mobile" id="toc-mobile" class="nav-link" data-scroll-target="#mobile"><span class="header-section-number">4.15</span> Mobile</a></li>
-  <li><a href="#youtube-channels" id="toc-youtube-channels" class="nav-link" data-scroll-target="#youtube-channels"><span class="header-section-number">4.16</span> YouTube Channels</a></li>
-  <li><a href="#nostaglia" id="toc-nostaglia" class="nav-link" data-scroll-target="#nostaglia"><span class="header-section-number">4.17</span> Nostaglia</a></li>
+  <li><a href="#programming" id="toc-programming" class="nav-link" data-scroll-target="#programming"><span class="header-section-number">4.3</span> Programming</a></li>
+  <li><a href="#job-schedulers" id="toc-job-schedulers" class="nav-link" data-scroll-target="#job-schedulers"><span class="header-section-number">4.4</span> Job Schedulers</a></li>
+  <li><a href="#multimedia" id="toc-multimedia" class="nav-link" data-scroll-target="#multimedia"><span class="header-section-number">4.5</span> Multimedia</a></li>
+  <li><a href="#terminals" id="toc-terminals" class="nav-link" data-scroll-target="#terminals"><span class="header-section-number">4.6</span> Terminals</a>
+  <ul class="collapse">
+  <li><a href="#emulators" id="toc-emulators" class="nav-link" data-scroll-target="#emulators"><span class="header-section-number">4.6.1</span> Emulators</a></li>
+  <li><a href="#sec-multiplex" id="toc-sec-multiplex" class="nav-link" data-scroll-target="#sec-multiplex"><span class="header-section-number">4.6.2</span> Multiplexers</a></li>
   </ul></li>
-  <li><a href="#content" id="toc-content" class="nav-link" data-scroll-target="#content"><span class="header-section-number">5</span> Content</a></li>
-  <li><a href="#professional-associations" id="toc-professional-associations" class="nav-link" data-scroll-target="#professional-associations"><span class="header-section-number">6</span> Professional Associations</a></li>
-  <li><a href="#u.s.-census-bureau" id="toc-u.s.-census-bureau" class="nav-link" data-scroll-target="#u.s.-census-bureau"><span class="header-section-number">7</span> U.S. Census Bureau</a></li>
-  <li><a href="#more-official-statistics" id="toc-more-official-statistics" class="nav-link" data-scroll-target="#more-official-statistics"><span class="header-section-number">8</span> More Official Statistics</a></li>
-  <li><a href="#university-of-maryland-baltimore-county" id="toc-university-of-maryland-baltimore-county" class="nav-link" data-scroll-target="#university-of-maryland-baltimore-county"><span class="header-section-number">9</span> University of Maryland, Baltimore County</a></li>
+  <li><a href="#password-managers" id="toc-password-managers" class="nav-link" data-scroll-target="#password-managers"><span class="header-section-number">4.7</span> Password Managers</a></li>
+  <li><a href="#web-browsers" id="toc-web-browsers" class="nav-link" data-scroll-target="#web-browsers"><span class="header-section-number">4.8</span> Web Browsers</a></li>
+  <li><a href="#virtual-machines" id="toc-virtual-machines" class="nav-link" data-scroll-target="#virtual-machines"><span class="header-section-number">4.9</span> Virtual Machines</a></li>
+  <li><a href="#handwritten-notes" id="toc-handwritten-notes" class="nav-link" data-scroll-target="#handwritten-notes"><span class="header-section-number">4.10</span> Handwritten Notes</a></li>
+  <li><a href="#diagrams" id="toc-diagrams" class="nav-link" data-scroll-target="#diagrams"><span class="header-section-number">4.11</span> Diagrams</a></li>
+  <li><a href="#kvm-control" id="toc-kvm-control" class="nav-link" data-scroll-target="#kvm-control"><span class="header-section-number">4.12</span> KVM Control</a></li>
+  <li><a href="#text-editors" id="toc-text-editors" class="nav-link" data-scroll-target="#text-editors"><span class="header-section-number">4.13</span> Text Editors</a></li>
+  <li><a href="#pdf-viewers" id="toc-pdf-viewers" class="nav-link" data-scroll-target="#pdf-viewers"><span class="header-section-number">4.14</span> PDF Viewers</a></li>
+  <li><a href="#shells" id="toc-shells" class="nav-link" data-scroll-target="#shells"><span class="header-section-number">4.15</span> Shells</a></li>
+  <li><a href="#email" id="toc-email" class="nav-link" data-scroll-target="#email"><span class="header-section-number">4.16</span> Email</a></li>
+  <li><a href="#nostaglia" id="toc-nostaglia" class="nav-link" data-scroll-target="#nostaglia"><span class="header-section-number">4.17</span> Nostaglia</a></li>
+  <li><a href="#games" id="toc-games" class="nav-link" data-scroll-target="#games"><span class="header-section-number">4.18</span> Games</a></li>
+  <li><a href="#www" id="toc-www" class="nav-link" data-scroll-target="#www"><span class="header-section-number">4.19</span> WWW</a></li>
+  </ul></li>
+  <li><a href="#mobile" id="toc-mobile" class="nav-link" data-scroll-target="#mobile"><span class="header-section-number">5</span> Mobile</a></li>
+  <li><a href="#on-the-web" id="toc-on-the-web" class="nav-link" data-scroll-target="#on-the-web"><span class="header-section-number">6</span> On the Web</a>
+  <ul class="collapse">
+  <li><a href="#sec-services-scm" id="toc-sec-services-scm" class="nav-link" data-scroll-target="#sec-services-scm"><span class="header-section-number">6.1</span> Source Control Management</a></li>
+  <li><a href="#document-authoring-1" id="toc-document-authoring-1" class="nav-link" data-scroll-target="#document-authoring-1"><span class="header-section-number">6.2</span> Document Authoring</a></li>
+  <li><a href="#cloud-storage" id="toc-cloud-storage" class="nav-link" data-scroll-target="#cloud-storage"><span class="header-section-number">6.3</span> Cloud Storage</a></li>
+  <li><a href="#digital-media" id="toc-digital-media" class="nav-link" data-scroll-target="#digital-media"><span class="header-section-number">6.4</span> Digital Media</a></li>
+  <li><a href="#youtube" id="toc-youtube" class="nav-link" data-scroll-target="#youtube"><span class="header-section-number">6.5</span> YouTube</a></li>
+  <li><a href="#professional-associations" id="toc-professional-associations" class="nav-link" data-scroll-target="#professional-associations"><span class="header-section-number">6.6</span> Professional Associations</a></li>
+  <li><a href="#u.s.-census-bureau" id="toc-u.s.-census-bureau" class="nav-link" data-scroll-target="#u.s.-census-bureau"><span class="header-section-number">6.7</span> U.S. Census Bureau</a></li>
+  <li><a href="#more-official-statistics" id="toc-more-official-statistics" class="nav-link" data-scroll-target="#more-official-statistics"><span class="header-section-number">6.8</span> More Official Statistics</a></li>
+  <li><a href="#university-of-maryland-baltimore-county" id="toc-university-of-maryland-baltimore-county" class="nav-link" data-scroll-target="#university-of-maryland-baltimore-county"><span class="header-section-number">6.9</span> University of Maryland, Baltimore County</a></li>
+  <li><a href="#domain-names" id="toc-domain-names" class="nav-link" data-scroll-target="#domain-names"><span class="header-section-number">6.10</span> Domain Names</a></li>
+  </ul></li>
   </ul>
 </nav>
 </nav>
@@ -168,7 +183,7 @@ ul.task-list li input[type="checkbox"] {
 <p>This page catalogues software projects and other useful resources on the web, especially those that I have personally found to be useful or interesting.</p>
 <p>Much of the software listed here is free and open source with major contributions from - or developed entirely by - dedicated community members. These efforts have resulted in a vast selection of reliable, high quality, and readily-available software.</p>
 </section>
-<section id="statistical-and-scientific-computing" class="level1" data-number="1">
+<section id="sec-statsci" class="level1" data-number="1">
 <h1 data-number="1"><span class="header-section-number">1</span> Statistical and Scientific Computing</h1>
 <section id="the-r-project" class="level2" data-number="1.1">
 <h2 data-number="1.1" class="anchored" data-anchor-id="the-r-project"><span class="header-section-number">1.1</span> The R Project</h2>
@@ -213,24 +228,20 @@ ul.task-list li input[type="checkbox"] {
 <section id="document-authoring" class="level1" data-number="2">
 <h1 data-number="2"><span class="header-section-number">2</span> Document Authoring</h1>
 <ul>
-<li><p><a href="https://www.latex-project.org">Latex</a> System for preparing high quality documents. Especially useful for typsetting mathematics. A large selection of contributed packages is available on <a href="https://ctan.org">CTAN</a>.</p></li>
-<li><p><a href="https://www.bibtex.org">BibTeX</a> System for managing references with Latex. Store references in a format-agnostic database file and render them to whichever format is needed when making citations.</p></li>
-<li><p><a href="https://quarto.org">Quarto</a> System for preparing articles, websites, books, and other documents with markdown and embedded R, Python, or Julia code. Code can be displayed with syntax highlighting and run dynamically as documents are compiled to facilitate reproducibility. Supports embedded Latex for typesetting math, BibTeX for references, and many other conveniences.</p></li>
 <li><p><a href="https://ctan.org/pkg/beamer">Beamer</a> Package for making slides with Latex.</p></li>
-<li><p><a href="https://www.math.umbc.edu/~rouben/umbcposter">UMBCposter</a> A Latex package for making posters. Developed and maintained by Dr.&nbsp;Rouben Rostamian at UMBC. Some alternatives are <a href="https://ctan.org/pkg/beamerposter">beamerposter</a> and <a href="https://ctan.org/pkg/tikzposter">tikzposter</a>.</p></li>
+<li><p><a href="https://www.bibtex.org">BibTeX</a> System for managing references with Latex. Store references in a format-agnostic database file and render them to whichever format is needed when making citations.</p></li>
+<li><p><a href="https://www.latex-project.org">Latex</a> System for preparing high quality documents. Especially useful for typsetting mathematics. A large selection of contributed packages is available on <a href="https://ctan.org">CTAN</a>.</p></li>
+<li><p><a href="https://pandoc.org">Pandoc</a> Convert documents written in markup language to another markup language or to rendered documents. For example, a Markdown document can be rendered to a PDF, HTML page, or Unix man page.</p></li>
+<li><p><a href="https://quarto.org">Quarto</a> System for preparing articles, websites, books, and other documents with markdown and embedded R, Python, or Julia code. Code can be displayed with syntax highlighting and run dynamically as documents are compiled to facilitate reproducibility. Supports embedded Latex for typesetting math, BibTeX for references, and many other conveniences.</p></li>
 <li><p><a href="https://www.texstudio.org">TeXstudio</a> IDE for authoring Latex documents.</p></li>
 <li><p><a href="https://tikz.net">Tikz</a> Extensive Latex package for technical graphics such as diagrams and plots. Also see <a href="https://ctan.org/pkg/pgf">PGF</a> and see <a href="https://ctan.org/pkg/pgfplots">PGFPlots</a>.</p></li>
+<li><p><a href="https://www.math.umbc.edu/~rouben/umbcposter">UMBCposter</a> A Latex package for making posters. Developed and maintained by Dr.&nbsp;Rouben Rostamian at UMBC. Some alternatives are <a href="https://ctan.org/pkg/beamerposter">beamerposter</a> and <a href="https://ctan.org/pkg/tikzposter">tikzposter</a>.</p></li>
 </ul>
 </section>
-<section id="collaboration" class="level1" data-number="3">
-<h1 data-number="3"><span class="header-section-number">3</span> Collaboration</h1>
-<ul>
-<li><p><a href="https://git-scm.com">Git</a> Tool for source control management. Especially suitable for text-oriented material such as source code.</p></li>
-<li><p><a href="https://codeberg.org/">Codeberg</a> a free hosting service for Git projects which is maintained by a non-profit organization in Berlin.</p></li>
-<li><p><a href="https://bitbucket.org">Bitbucket</a>, <a href="https://github.com">Github</a>, <a href="https://gitlab.com">GitLab</a> Paid services that host Git projects. They each have a free tier with limited hosting of private projects and use of <a href="https://git-lfs.com">large file storage</a>, but are a good option for enlisting collaborators who do not otherwise have an account.</p></li>
-<li><p><a href="https://www.overleaf.com">Overleaf</a> Collaboration environment for writing Latex documents. Provides a browser-based editor, and also supports Git to work outside of the editor.</p></li>
-<li><p><a href="https://www.box.com">Box</a>, <a href="https://www.dropbox.com">DropBox</a>, <a href="https://drive.google.com">Google Drive</a> Shared storage, for files other than source code</p></li>
-</ul>
+<section id="source-control-management" class="level1" data-number="3">
+<h1 data-number="3"><span class="header-section-number">3</span> Source Control Management</h1>
+<p>I encourage you to incorporate source control management (SCM) into your workflow if you do not already. Although it is especially intended for collaborating with a team on source code projects, it can be applied to any individual projects that focus on plain text. This includes Latex documents, Markdown notes, and code for data analyses or simulations. SCM tracks the history of changes to your project files, which can be browsed or rewound if necessary. It is also useful if you work on multiple computers, to ensure the same versions of files are on all computers. SCM services (see <a href="#sec-services-scm" class="quarto-xref">Section&nbsp;6.1</a> can be used to host important projects to avoid losing work to a computer failure.</p>
+<p><a href="https://git-scm.com">Git</a> is the most popular tool for source control management. Some alternatives are <a href="https://www.mercurial-scm.org">Mercurial</a>, <a href="https://subversion.apache.org">Subversion</a>, and the classic <a href="https://cvs.nongnu.org">CVS</a>, but I would stick with Git unless you have a need to look elsewhere.</p>
 </section>
 <section id="general-computing" class="level1" data-number="4">
 <h1 data-number="4"><span class="header-section-number">4</span> General Computing</h1>
@@ -259,88 +270,140 @@ ul.task-list li input[type="checkbox"] {
 <section id="window-managers" class="level3" data-number="4.2.1">
 <h3 data-number="4.2.1" class="anchored" data-anchor-id="window-managers"><span class="header-section-number">4.2.1</span> Window Managers</h3>
 <ul>
-<li><p><a href="https://dwm.suckless.org">dwm</a> A suckless tiling window manager for X11. Has inspired - or been used as a basis for - a number of other tiling window managers.</p></li>
 <li><p><a href="https://awesomewm.org">Awesome WM</a> A window manager for X11 started as a fork of dwm that is non-suckless. Includes many features in the main code base and is highly configurable and extensible via Lua scripting.</p></li>
-<li><p><a href="https://ox-docs.vercel.app">OXWM</a> A window manager for X11 inspired by dwm which is written in Rust. Like Awesome WM, it is non-suckless and configured via Lua. OXWM is geared toward preserving the minimalist tiling experience of dwm, in contrast to Awesome, but also toward providing a sensible feature set that would require patches in dwm.</p></li>
-<li><p><a href="https://xmonad.org">Xmonad</a> Another non-suckless window manager for X11 which was inspired by dwm. Highly regarded in the online Linux community. Is written in the functional language Haskell; configuration is also done via Haskell.</p></li>
 <li><p><a href="https://codeberg.org/dwl">dwl</a> A port of dwm for Wayland.</p></li>
+<li><p><a href="https://dwm.suckless.org">dwm</a> A suckless tiling window manager for X11. Has inspired - or been used as a basis for - a number of other tiling window managers.</p></li>
 <li><p><a href="https://yalter.github.io/niri">Niri</a> A scrolling window manager for Wayland that supports some aspects of tiling. I find this one to be very natural and intuitive. Here, each workspace is a row of windows where the windows may be spawned and removed as needed. One or more columns of the workspace can be on screen at a time. Users can navigate within and between workspaces, and dynamically rearrange the layout as desired.</p></li>
+<li><p><a href="https://openbox.org">Openbox</a> A lightweight floating window manager. Pairs well with the <a href="https://github.com/semplice/tint2">tint2</a> status bar.</p></li>
+<li><p><a href="https://ox-docs.vercel.app">oxwm</a> A window manager for X11 inspired by dwm which is written in Rust. Like Awesome WM, it is non-suckless and configured via Lua. oxwm is geared toward preserving the minimalist tiling experience of dwm, in contrast to Awesome, but also toward providing a sensible feature set that would require patches in dwm.</p></li>
 <li><p><a href="https://www.xfce.org">Xfce</a> A desktop enviroment that is fully featured and intuitive while remaining relatively light on system resources. Is visually pleasing (subjectively) while avoiding unnecessary graphical effects.</p></li>
+<li><p><a href="https://xmonad.org">Xmonad</a> Another non-suckless window manager for X11 which was inspired by dwm. Highly regarded in the online Linux community. Is written in the functional language Haskell; configuration is also done via Haskell.</p></li>
 </ul>
 </section>
 <section id="supporting-tools" class="level3" data-number="4.2.2">
 <h3 data-number="4.2.2" class="anchored" data-anchor-id="supporting-tools"><span class="header-section-number">4.2.2</span> Supporting Tools</h3>
 <ul>
+<li><p><a href="https://github.com/rcalixte/awesome-wayland">Awesome Wayland</a> A curated list of tools for Wayland.</p></li>
+<li><p><a href="https://tools.suckless.org/dmenu">dmenu</a> A suckless X11 menu tool. Can readily be leveraged in scripts to create user defined menus. Menus can be quickly traversed using a fuzzy search. Something similar can be accomplished on the command line with <a href="https://github.com/junegunn/fzf">fzf</a>.</p></li>
+<li><p><a href="https://www.nerdfonts.com">Nerdfonts</a> A collection of high quality open source fonts for programmers and enthusiasts. Includes a number of unicode <a href="https://nerdfonts.ytyng.com">glyphs</a> which can be used as icons in DIY user interfaces.</p></li>
+<li><p><a href="https://github.com/davatorium/rofi">rofi</a> A more sophisticated menu tool with support for both X11 and Wayland. Features a “dmenu emulation” mode allowing it to be used as a drop-in replacement for dmenu.</p></li>
 <li><p><a href="https://tools.suckless.org/slstatus">slstatus</a> A suckless status bar for X11. Pairs well with dwm for a suckless DIY setup.</p></li>
 <li><p><a href="https://tools.suckless.org/slock/">slock</a> An extremely minimal suckless screen locking tool for X11.</p></li>
-<li><p><a href="https://st.suckless.org">st</a> The suckless terminal emulator for X11. Minimal and light on memory use but can be patched into a full-featured terminal.</p></li>
-<li><p><a href="https://tools.suckless.org/dmenu">dmenu</a> A suckless X11 menu tool. Can readily be leveraged in scripts to create user defined menus. Menus can be quickly traversed using a fuzzy search. Something similar can be accomplished on the command line with <a href="https://github.com/junegunn/fzf">fzf</a>.</p></li>
-<li><p><a href="https://codeberg.org/dnkl/foot">foot</a> A lightweight but full-featured terminal emulator for Wayland. Can be run as a daemon with clients to save resources when using multiple instances.</p></li>
-<li><p><a href="https://github.com/davatorium/rofi">rofi</a> A more sophisticated menu tool with support for both X11 and Wayland. Features a “dmenu emulation” mode allowing it to be used as a drop-in replacement for dmenu.</p></li>
 <li><p><a href="https://waybar.org">waybar</a> A highly customizable status bar for use with Wayland window managers.</p></li>
-<li><p><a href="https://github.com/rcalixte/awesome-wayland">Awesome Wayland</a> A curated list of tools for Wayland.</p></li>
+<li><p><a href="https://github.com/v1cont/yad">yad</a> Yet Another Dialog. A command line tool to make windows with text and simple dialogs. Really useful for making quick informative displays in a customized window manager.</p></li>
 </ul>
 </section>
 </section>
-<section id="job-schedulers" class="level2" data-number="4.3">
-<h2 data-number="4.3" class="anchored" data-anchor-id="job-schedulers"><span class="header-section-number">4.3</span> Job Schedulers</h2>
+<section id="programming" class="level2" data-number="4.3">
+<h2 data-number="4.3" class="anchored" data-anchor-id="programming"><span class="header-section-number">4.3</span> Programming</h2>
+<p>The following programming languages and utilities that have not been listed in <a href="#sec-statsci" class="quarto-xref">Section&nbsp;1</a>. I have experience with some of them; the rest are here because I thought they were interesting or have noticed them used in projects.</p>
+<p>Programming languages.</p>
+<ul>
+<li><p><a href="Go">Go</a></p></li>
+<li><p><a href="Rust">Rust</a></p></li>
+<li><p><a href="Zig">Zig</a></p></li>
+<li><p><a href="Perl">Perl</a></p></li>
+</ul>
+<p>Build tools.</p>
+<ul>
+<li><p><a href="Make">Make</a></p></li>
+<li><p><a href="CMake">CMake</a></p></li>
+<li><p><a href="Meson">Meson</a></p></li>
+<li><p><a href="Ninja">Ninja</a></p></li>
+</ul>
+<p>Documentation.</p>
+<ul>
+<li><a href="Doxygen">Doxygen</a></li>
+</ul>
+</section>
+<section id="job-schedulers" class="level2" data-number="4.4">
+<h2 data-number="4.4" class="anchored" data-anchor-id="job-schedulers"><span class="header-section-number">4.4</span> Job Schedulers</h2>
 <p>Schedulers are often used in multi-user environments to manage resources among users. Users queue up computing jobs so that they run as processors become available. Useful for running large simulations which can require hours or days of computing time. Most commonly used on on high performance machines and distributed computing clusters</p>
-<p>A job scheduler might be overkill when it is easy to coordinate which jobs are running at a particular time. I wrote a simple <a href="https://github.com/andrewraim/worker">worker</a> tool to gradually run levels of a simulation using a fixed number of processors. Also see <a href="#sec-multiplex" class="quarto-xref">Section&nbsp;4.13</a> for terminal multiplexers which create sessions that you can leave and reenter; these can be used to manage long-running interactive jobs.</p>
+<p>A job scheduler might be overkill when it is easy to coordinate which jobs are running at a particular time. I wrote a simple <a href="https://github.com/andrewraim/worker">worker</a> tool to gradually run levels of a simulation using a fixed number of processors. Also see <a href="#sec-multiplex" class="quarto-xref">Section&nbsp;4.6.2</a> for terminal multiplexers which create sessions that you can leave and reenter; these can be used to manage long-running interactive jobs.</p>
 <ul>
 <li><p><a href="https://www.openpbs.org">OpenPBS</a> An open source version of the commercial <a href="https://altair.com/pbs-professional">PBS Professional</a> software.</p></li>
 <li><p><a href="https://slurm.schedmd.com">Slurm</a> An open source workload manager.</p></li>
 </ul>
 </section>
-<section id="multimedia" class="level2" data-number="4.4">
-<h2 data-number="4.4" class="anchored" data-anchor-id="multimedia"><span class="header-section-number">4.4</span> Multimedia</h2>
+<section id="multimedia" class="level2" data-number="4.5">
+<h2 data-number="4.5" class="anchored" data-anchor-id="multimedia"><span class="header-section-number">4.5</span> Multimedia</h2>
 <ul>
-<li><p><a href="https://obsproject.com">OBS Studio</a> Capture your PC’s display, audio, and video for recording or streaming.</p></li>
 <li><p><a href="https://www.audacityteam.org">Audacity</a> Audio recording, editing, and processing.</p></li>
 <li><p><a href="https://jliljebl.github.io/flowblade">Flowblade</a> Video editing.</p></li>
-<li><p><a href="https://kdenlive.org">Kdenlive</a> Video editing.</p></li>
 <li><p><a href="https://www.gimp.org">GIMP</a> Image editing.</p></li>
-<li><p><a href="https://www.videolan.org/vlc">VLC</a> a media player for audio and video.</p></li>
-<li><p><a href="https://github.com/ralph-irving/squeezelite">Squeezelite</a> A media streaming daemon that can be used to play audio files, internet radio, and other sources on a PC. Can be paired with <a href="https://github.com/nikclayton/android-squeezer">Squeezer</a> to use an Android phone as a remote control.</p></li>
-<li><p><a href="https://nbedos.github.io/termtosvg/">termtosvg</a> Record a terminal session as an SVG animation. Useful for short compelling demonstrations of Linux tools. Animation files take relatively little space and can be embedded on a website.</p></li>
+<li><p><a href="https://guitarix.org">Guitarix</a> Open source software to use a computer as a guitar amp. Includes a selection of amp and effects models.</p></li>
+<li><p><a href="https://kdenlive.org">Kdenlive</a> Video editing.</p></li>
+<li><p><a href="https://lyrion.org">Lyrion Music Server</a> A headless music streaming server that can be used to control music players on the network. It can play internet radio, local audio files, and more. It can be controlled through an internal HTTP page or a mobile app. Pairs well with SqueezeLite and Squeezer.</p></li>
+<li><p><a href="https://minidlna.com">MiniDLNA</a> The DLNA protocol allows sharing of media files (photos, videos, and audio) seamlessly among devices on your internal network. MiniDLNA is an easy to use DLNA server.</p></li>
+<li><p><a href="https://obsproject.com">OBS Studio</a> Capture your PC’s display, audio, and video for recording or streaming.</p></li>
 <li><p><a href="https://www.thregr.org/wavexx/software/screenkey/">Screenkey</a> Display your keystokes in real time as an animated banner; useful for demonstrations.</p></li>
+<li><p><a href="https://github.com/nikclayton/android-squeezer">Squeezer</a> An Android app that lets a mobile phone be used as a remote control for SqueezeLite. It can switch between SqueezeLite servers if there are multiple on the network.</p></li>
+<li><p><a href="https://github.com/ralph-irving/squeezelite">SqueezeLite</a> A headless audio playing daemon. Set it up on a computer with speakers, headphones, or other audio output to use it as a network music streamer.</p></li>
+<li><p><a href="https://nbedos.github.io/termtosvg/">termtosvg</a> Record a terminal session as an SVG animation. Useful for short compelling demonstrations of Linux tools. Animation files take relatively little space and can be embedded on a website.</p></li>
+<li><p><a href="https://www.videolan.org/vlc">VLC</a> A media player for audio and video.</p></li>
 </ul>
 </section>
-<section id="web-browsers" class="level2" data-number="4.5">
-<h2 data-number="4.5" class="anchored" data-anchor-id="web-browsers"><span class="header-section-number">4.5</span> Web Browsers</h2>
+<section id="terminals" class="level2" data-number="4.6">
+<h2 data-number="4.6" class="anchored" data-anchor-id="terminals"><span class="header-section-number">4.6</span> Terminals</h2>
+<section id="emulators" class="level3" data-number="4.6.1">
+<h3 data-number="4.6.1" class="anchored" data-anchor-id="emulators"><span class="header-section-number">4.6.1</span> Emulators</h3>
+<ul>
+<li><p><a href="https://alacritty.org">Alacritty</a> A modern terminal emulator with GPU support. It can be run as a daemon with individual terminal instances as clients.</p></li>
+<li><p><a href="https://codeberg.org/dnkl/foot">foot</a> A lightweight but full-featured terminal emulator for Wayland. Can be run as a daemon with clients to save resources when using multiple instances.</p></li>
+<li><p><a href="https://st.suckless.org">st</a> The suckless terminal emulator for X11. Minimal and light on memory use but can be patched into a full-featured terminal.</p></li>
+</ul>
+</section>
+<section id="sec-multiplex" class="level3" data-number="4.6.2">
+<h3 data-number="4.6.2" class="anchored" data-anchor-id="sec-multiplex"><span class="header-section-number">4.6.2</span> Multiplexers</h3>
+<p>Set up persistent terminal sessions that you can detach from and reattach to. Sessions can contain multiple terminals organized into windows, tabs, or other arrangements. Useful for running a long interactive job on a server where you occasionally want to interact with it.</p>
+<ul>
+<li><p><a href="https://www.gnu.org/software/screen">GNU Screen</a> A classic terminal multiplexer. Might be available on some systems where tmux is not.</p></li>
+<li><p><a href="https://github.com/tmux/tmux/wiki">tmux</a> A popular multiplexer in the Linux community that can be heavily customized. Can be extended with <a href="https://github.com/tmux-plugins">plugins</a> such as the esteemed <a href="https://github.com/catppuccin/tmux">Catppuccin</a> theme. Here is a <a href="https://www.tonybtw.com/tutorial/tmux/">guide</a> and accompanying <a href="https://youtu.be/XivdyrFCV4M">video</a> on getting started. Here is a <a href="https://gist.github.com/MohamedAlaa/2961058">cheat sheet</a> with some useful commands and keybindings.</p></li>
+</ul>
+</section>
+</section>
+<section id="password-managers" class="level2" data-number="4.7">
+<h2 data-number="4.7" class="anchored" data-anchor-id="password-managers"><span class="header-section-number">4.7</span> Password Managers</h2>
+<p><a href="https://www.passwordstore.org">pass</a> is a command line tool to store and retrieve passwords and other sensitive information. Encryption is based on <a href="https://www.gnupg.org">GPG</a>. The password store is integrated with Git to faciliate self-hosting. Useful add-ons are available, including <a href="https://github.com/pass-extension/pass-otp#readme">pass-otp</a> to store and use one-time-password (OTP) tokens, and <a href="https://qtpass.org">qtpass</a> if you prefer a graphical interface.</p>
+</section>
+<section id="web-browsers" class="level2" data-number="4.8">
+<h2 data-number="4.8" class="anchored" data-anchor-id="web-browsers"><span class="header-section-number">4.8</span> Web Browsers</h2>
 <ul>
 <li><p><a href="https://www.mozilla.org/en-US/firefox">Firefox</a> A popular open source web browser. Variants such as <a href="https://librewolf.net">LibreWolf</a> and <a href="https://icecatbrowser.org">IceCat</a> seek to address criticisms of the primary Mozilla project.</p></li>
-<li><p><a href="https://www.chromium.org">Chromium</a> The open source web browser on which <a href="https://www.google.com/chrome">Google Chrome</a> and Microsoft Edge are based. <a href="https://brave.com">Brave</a> is a variant of Chromium that focuses on privacy.</p></li>
+<li><p><a href="https://www.chromium.org">Chromium</a> The open source web browser on which <a href="https://www.google.com/chrome">Google Chrome</a> and <a href="https://explore.microsoft.com/en-us/edge">Microsoft Edge</a> are based. <a href="https://brave.com">Brave</a> and <a href="https://helium.computer">Helium</a> are open source variants of Chromium that especially focus on privacy and simplicity.</p></li>
 <li><p><a href="https://qutebrowser.org">qutebrowser</a> A minimalist open source web browser which is primary controlled by the keyboard. Uses Vim-style keybindings.</p></li>
 </ul>
 </section>
-<section id="virtual-machines" class="level2" data-number="4.6">
-<h2 data-number="4.6" class="anchored" data-anchor-id="virtual-machines"><span class="header-section-number">4.6</span> Virtual Machines</h2>
+<section id="virtual-machines" class="level2" data-number="4.9">
+<h2 data-number="4.9" class="anchored" data-anchor-id="virtual-machines"><span class="header-section-number">4.9</span> Virtual Machines</h2>
 <ul>
-<li><a href="https://virt-manager.org">Virtual Machine Manager</a> An application to run and manage virtual machines. Uses the <a href="https://libvirt.org/">libvirt</a> virtualization API. Both of these are open source.</li>
+<li><p><a href="https://www.docker.com">Docker</a> Packages services into “containers”. These are portable and relatively easier to work with than setting up the individual components directly on your system. For example, <a href="https://hub.docker.com/r/posit/workbench">here</a> is a container for R Studio Workbench, a cloud development environment by Posit for data science. See <a href="https://hub.docker.com">Docker Hub</a> for many other offerings.</p></li>
+<li><p><a href="https://virt-manager.org">Virtual Machine Manager</a> An application to run and manage virtual machines. Uses the <a href="https://libvirt.org/">libvirt</a> virtualization API. Both of these are open source.</p></li>
 </ul>
 </section>
-<section id="handwritten-notes" class="level2" data-number="4.7">
-<h2 data-number="4.7" class="anchored" data-anchor-id="handwritten-notes"><span class="header-section-number">4.7</span> Handwritten Notes</h2>
+<section id="handwritten-notes" class="level2" data-number="4.10">
+<h2 data-number="4.10" class="anchored" data-anchor-id="handwritten-notes"><span class="header-section-number">4.10</span> Handwritten Notes</h2>
 <ul>
 <li><p><a href="https://xournalpp.github.io">Xournalpp</a> Take handwritten notes on your computer which can be edited and maintained as files. Especially useful with a writing tablet such as the <a href="https://www.wacom.com/en-us/products/pen-tablets/wacom-intuos">Wacom Intuous</a>.</p></li>
 <li><p><a href="https://www.styluslabs.com">Write</a> Another excellent program for handwritten notes by Stylus Labs. Appears to be free but not completely open source like Xournal.</p></li>
 </ul>
 </section>
-<section id="diagrams" class="level2" data-number="4.8">
-<h2 data-number="4.8" class="anchored" data-anchor-id="diagrams"><span class="header-section-number">4.8</span> Diagrams</h2>
+<section id="diagrams" class="level2" data-number="4.11">
+<h2 data-number="4.11" class="anchored" data-anchor-id="diagrams"><span class="header-section-number">4.11</span> Diagrams</h2>
 <ul>
 <li><p><a href="https://graphviz.org">Graphviz</a> Render diagrams programatically. Graphviz code chunks are supported in <a href="https://quarto.org/docs/authoring/diagrams.html">Quarto</a>.</p></li>
 <li><p><a href="https://mermaid.js.org">Mermaid</a> Render diagrams programatically. Mermaid code chunks are supported in <a href="https://quarto.org/docs/authoring/diagrams.html">Quarto</a>.</p></li>
 </ul>
 </section>
-<section id="other" class="level2" data-number="4.9">
-<h2 data-number="4.9" class="anchored" data-anchor-id="other"><span class="header-section-number">4.9</span> Other</h2>
+<section id="kvm-control" class="level2" data-number="4.12">
+<h2 data-number="4.12" class="anchored" data-anchor-id="kvm-control"><span class="header-section-number">4.12</span> KVM Control</h2>
 <ul>
-<li><a href="https://symless.com/synergy">Synergy</a> Control multiple computers using a single mouse and keyboard. Computers may be different architectures running different OSes. Commercial software by Symless based on their open source project <a href="https://github.com/deskflow/deskflow">Deskflow</a>.</li>
+<li><p><a href="https://symless.com/synergy">Synergy</a> Control multiple computers using a single mouse and keyboard. Computers may be different architectures running different OSes. Commercial software by Symless based on their open source project <a href="https://github.com/deskflow/deskflow">Deskflow</a>.</p></li>
+<li><p><a href="https://github.com/jbensmann/mouseless">mouseless</a> An open source project that lets you bind mouse movements and clicks to your keyboard. One useful application is to control a computer from a couch with only a wireless keyboard.</p></li>
 </ul>
 </section>
-<section id="text-editors" class="level2" data-number="4.10">
-<h2 data-number="4.10" class="anchored" data-anchor-id="text-editors"><span class="header-section-number">4.10</span> Text Editors</h2>
+<section id="text-editors" class="level2" data-number="4.13">
+<h2 data-number="4.13" class="anchored" data-anchor-id="text-editors"><span class="header-section-number">4.13</span> Text Editors</h2>
 <ul>
 <li><p><a href="https://www.vim.org">Vim</a> Visual text editor for the terminal. Does not require a graphical environment. It is a “modal” editor because usage involves switching between several modes. There is a learning curve to become comfortable with basic use and then incorporate more advanced capabilities. Here is a browsable version of the internal <a href="https://vimdoc.sourceforge.net/htmldoc/quickref.html">quick reference</a>. Here is a more condensed <a href="https://vim.rtorr.com">cheat sheet</a> that is suitable for printing and hanging on a wall. There is also a universe of <a href="https://vimawesome.com">plugins</a> to add functionality and customize the look and feel. Some favorite plugins are <a href="https://github.com/vimwiki/vimwiki">vimwiki</a> to use Vim as a personal Wiki using Markdown (or several other syntax options) and <a href="https://github.com/itchyny/lightline.vim">lightline</a> to give the status bar a sleek appearance. There are also language-specific plugins such as <a href="https://github.com/JuliaEditorSupport/julia-vim">julia-vim</a> for Julia.</p></li>
 <li><p><a href="https://neovim.io">Neovim</a> A more recent Vim project with some enhancements. The plugin <a href="https://github.com/R-nvim/R.nvim">R.nvim</a> for R appears to turn Neovim into an IDE-like environment for R programming.</p></li>
@@ -350,15 +413,15 @@ ul.task-list li input[type="checkbox"] {
 <li><p><a href="Featherpad">Featherpad</a> A lightweight graphical text editor with minimal prerequisites; in particular, does not require a specific desktop environment to be installed. Has some useful features like syntax highlighting and tabs and uses familiar keybindings like <code>Ctrl-C</code> to copy.</p></li>
 </ul>
 </section>
-<section id="pdf-viewers" class="level2" data-number="4.11">
-<h2 data-number="4.11" class="anchored" data-anchor-id="pdf-viewers"><span class="header-section-number">4.11</span> PDF Viewers</h2>
+<section id="pdf-viewers" class="level2" data-number="4.14">
+<h2 data-number="4.14" class="anchored" data-anchor-id="pdf-viewers"><span class="header-section-number">4.14</span> PDF Viewers</h2>
 <ul>
 <li><p><a href="https://github.com/bendikro/qpdfview">qpdfview</a> A PDF viewer that supports tabs for opening multiple documents. Does not require any particular desktop environment to be installed. Can also view DjVu and Postscript files.</p></li>
 <li><p><a href="https://pwmt.org/projects/zathura">Zathura</a> A minimalist graphical PDF viewer that uses Vim-like <a href="https://pwmt.org/projects/zathura/documentation/">keybindings</a> for navigation. It is intended to operate on a single PDF at a time.</p></li>
 </ul>
 </section>
-<section id="shells" class="level2" data-number="4.12">
-<h2 data-number="4.12" class="anchored" data-anchor-id="shells"><span class="header-section-number">4.12</span> Shells</h2>
+<section id="shells" class="level2" data-number="4.15">
+<h2 data-number="4.15" class="anchored" data-anchor-id="shells"><span class="header-section-number">4.15</span> Shells</h2>
 <p>The shell interprets commands on the terminal and manages the execution of programs. Shells include a scripting language that can be used to automate tedious tasks and implement useful tools.</p>
 <ul>
 <li><p><a href="https://www.gnu.org/software/bash">Bash</a> One of the most standard shells in modern Linux-based systems. It often comes packaged with distros. See <a href="https://github.com/ohmybash/oh-my-bash">Oh My Bash</a> for a customization framework.</p></li>
@@ -366,40 +429,12 @@ ul.task-list li input[type="checkbox"] {
 <li><p><a href="https://fishshell.com">Fish</a> A sleek shell with many appealing features, but whose scripting language deviates substantially from Bash and Zsh.</p></li>
 </ul>
 </section>
-<section id="sec-multiplex" class="level2" data-number="4.13">
-<h2 data-number="4.13" class="anchored" data-anchor-id="sec-multiplex"><span class="header-section-number">4.13</span> Terminal Multiplexers</h2>
-<p>Set up persistent terminal sessions that you can detach from and reattach to. Sessions can contain multiple terminals organized into windows, tabs, or other arrangements. Useful for running a long interactive job on a server where you occasionally want to interact with it.</p>
+<section id="email" class="level2" data-number="4.16">
+<h2 data-number="4.16" class="anchored" data-anchor-id="email"><span class="header-section-number">4.16</span> Email</h2>
 <ul>
-<li><p><a href="https://www.gnu.org/software/screen">GNU Screen</a> A classic terminal multiplexer. Might be available on some systems where tmux is not.</p></li>
-<li><p><a href="https://github.com/tmux/tmux/wiki">tmux</a> A popular multiplexer in the Linux community that can be heavily customized. Can be extended with <a href="https://github.com/tmux-plugins">plugins</a> such as the esteemed <a href="https://github.com/catppuccin/tmux">Catppuccin</a> theme. Here is a <a href="https://www.tonybtw.com/tutorial/tmux/">guide</a> and accompanying <a href="https://youtu.be/XivdyrFCV4M">video</a> on getting started. Here is a <a href="https://gist.github.com/MohamedAlaa/2961058">cheat sheet</a> with some useful commands and keybindings.</p></li>
-</ul>
-</section>
-<section id="email" class="level2" data-number="4.14">
-<h2 data-number="4.14" class="anchored" data-anchor-id="email"><span class="header-section-number">4.14</span> Email</h2>
-<ul>
-<li><p><a href="http://www.mutt.org">Mutt</a> A classic email client for the terminal that is still used by terminal enthusiasts. Also see <a href="https://neomutt.org">NeoMutt</a> which is a fork of Mutt that supports additional features.</p></li>
 <li><p><a href="https://aerc-mail.org">Aerc</a> A recently developed email client for the terminal that attempts to improve upon Mutt/NeoMutt. For example, uses tabs so that composed messages and other functions display in a common interface.</p></li>
 <li><p><a href="https://alpineapp.email">Alpine</a> The successor of <a href="pine">Pine</a> which was another widely used email client for the terminal.</p></li>
-</ul>
-</section>
-<section id="mobile" class="level2" data-number="4.15">
-<h2 data-number="4.15" class="anchored" data-anchor-id="mobile"><span class="header-section-number">4.15</span> Mobile</h2>
-<ul>
-<li><p><a href="https://grapheneos.org">Graphene OS</a> is a community-maintained variant of Android OS which is focused on privacy and security. It is compatible with many Android apps and can run a sandboxed version of Google Play services.</p></li>
-<li><p><a href="https://vanadium.github.io">Vanadium</a> A variant of Chromium for Android.</p></li>
-<li><p><a href="https://f-droid.org/en">F-Droid</a> A repository of open source apps for Android.</p></li>
-</ul>
-</section>
-<section id="youtube-channels" class="level2" data-number="4.16">
-<h2 data-number="4.16" class="anchored" data-anchor-id="youtube-channels"><span class="header-section-number">4.16</span> YouTube Channels</h2>
-<p>Here are some of the many computing-oriented channels on YouTube that I found especially informative or inspiring. These are most Linux-oriented and focus on open source software, minimalism, customization, and scripting.</p>
-<ul>
-<li><p><a href="https://www.youtube.com/@BreadOnPenguins">Bread on Penguins</a></p></li>
-<li><p><a href="https://www.youtube.com/@BrodieRobertson">Brodie Robertson</a></p></li>
-<li><p><a href="https://www.youtube.com/@DistroTube">Distro Tube</a></p></li>
-<li><p><a href="https://www.youtube.com/@ExplainingComputers">Explaining Computers</a> Content covers not only Linux but also hobbyist projects involving devices like the Raspberry Pi.</p></li>
-<li><p><a href="https://www.youtube.com/@LukeSmithxyz">Luke Smith</a> Seems to have shifted from Linux-oriented content; see videos from 2023 and earlier for that material.</p></li>
-<li><p><a href="https://www.youtube.com/@tony-btw">Tony BTW</a> Well executed Linux-oriented tutorials that are easy to follow.</p></li>
+<li><p><a href="http://www.mutt.org">Mutt</a> A classic email client for the terminal that is still used by terminal enthusiasts. Also see <a href="https://neomutt.org">NeoMutt</a> which is a fork of Mutt that supports additional features.</p></li>
 </ul>
 </section>
 <section id="nostaglia" class="level2" data-number="4.17">
@@ -410,23 +445,95 @@ ul.task-list li input[type="checkbox"] {
 <li><p><a href="https://www.arbornet.org/m-net.php">M-Net</a> One of the first public-access UNIX systems. Hosted by the Arbornet organization in Ann Arbor, Michigan.</p></li>
 </ul>
 </section>
-</section>
-<section id="content" class="level1" data-number="5">
-<h1 data-number="5"><span class="header-section-number">5</span> Content</h1>
+<section id="games" class="level2" data-number="4.18">
+<h2 data-number="4.18" class="anchored" data-anchor-id="games"><span class="header-section-number">4.18</span> Games</h2>
+<p>An emulator is a program that mimics a video game system so that its games can run on a standard computer. Such projects exist for almost every classic system including NES, Genesis, and Playstation. In some cases, many emulators are available for the same system. See <a href="https://emulation.gametechwiki.com/index.php/List_of_recommended_emulators">Emulation General Wiki</a> for some examples.</p>
+<p>The following are front-ends for for emulators. These provide a nice interface for navigating and using them.</p>
 <ul>
-<li><a href="https://archive.org">Internet Archive</a> An extensive non-profit digital library of texts, movies, software, music, and more.</li>
+<li><p><a href="https://github.com/aloshi/EmulationStation">Emulation Station</a></p></li>
+<li><p><a href="https://www.retroarch.com">RetroArch</a></p></li>
+</ul>
+<p>USB gamepads can be configured with the programs above. They can also be used as general pointing devices as a mouse or trackpad replacement. One program that facilitates this is <a href="amx">AntiMicroX</a>.</p>
+</section>
+<section id="www" class="level2" data-number="4.19">
+<h2 data-number="4.19" class="anchored" data-anchor-id="www"><span class="header-section-number">4.19</span> WWW</h2>
+<ul>
+<li><p><a href="https://caddyserver.com">Caddy</a> A web server that is very easy to set up and start using.</p></li>
+<li><p><a href="https://thekelleys.org.uk/dnsmasq/doc.html">dnsmasq</a> Assign hostnames to computers in your internal network so you don’t need to memorize their IP addresses.</p></li>
 </ul>
 </section>
-<section id="professional-associations" class="level1" data-number="6">
-<h1 data-number="6"><span class="header-section-number">6</span> Professional Associations</h1>
+</section>
+<section id="mobile" class="level1" data-number="5">
+<h1 data-number="5"><span class="header-section-number">5</span> Mobile</h1>
+<ul>
+<li><p><a href="https://grapheneos.org">Graphene OS</a> is a community-maintained variant of Android OS which is focused on privacy and security. It is compatible with many Android apps and can run a sandboxed version of Google Play services.</p></li>
+<li><p><a href="https://vanadium.github.io">Vanadium</a> A variant of Chromium for Android.</p></li>
+<li><p><a href="https://f-droid.org/en">F-Droid</a> A repository of open source apps for Android.</p></li>
+</ul>
+</section>
+<section id="on-the-web" class="level1" data-number="6">
+<h1 data-number="6"><span class="header-section-number">6</span> On the Web</h1>
+<section id="sec-services-scm" class="level2" data-number="6.1">
+<h2 data-number="6.1" class="anchored" data-anchor-id="sec-services-scm"><span class="header-section-number">6.1</span> Source Control Management</h2>
+<p>The following are paid services that host Git projects. They each have a free tier with limited hosting of private projects and use of <a href="https://git-lfs.com">large file storage</a>, but are a good option for enlisting collaborators who do not otherwise have an account.</p>
+<ul>
+<li><a href="https://bitbucket.org">Bitbucket</a></li>
+<li><a href="https://github.com">Github</a></li>
+<li><a href="https://gitlab.com">GitLab</a></li>
+</ul>
+<p><a href="https://codeberg.org/">Codeberg</a> is a free hosting service for Git projects which is maintained by a non-profit organization in Berlin.</p>
+</section>
+<section id="document-authoring-1" class="level2" data-number="6.2">
+<h2 data-number="6.2" class="anchored" data-anchor-id="document-authoring-1"><span class="header-section-number">6.2</span> Document Authoring</h2>
+<ul>
+<li><p><a href="https://arxiv.org">ArXiv</a> is an open access archive for academic articles, originally hosted by Cornell and now hosted by a nonprofit corporation. It is often used by researchers to host preprints of articles they have submitted to journals for peer review.</p></li>
+<li><p><a href="https://www.overleaf.com">Overleaf</a> is a collaborative environment for writing Latex documents. Provides a browser-based editor, and also supports Git to work outside of the editor.</p></li>
+<li><p><a href="https://pmc.ncbi.nlm.nih.gov">PubMed Central</a> is an open access archive for academic articles hosted by U.S. National Library of Medicine. It is especially geared toward biomedical and life sciences.</p></li>
+<li><p><a href="https://zenodo.org">Zenodo</a> is an open access archive for academic articles, datasets, software, and other materials. It is hosted by CERN and OpenAIRE. It can be used to host supplemental files for published articles.</p></li>
+<li><p><a href="https://www.zotero.org">Zotero</a> is a free service for curating bibliographic data. Collections of references can be organized by project or topic. Groups can be created to facilitate sharing. Some document storage is provided with the free account and additional storage can be purchased. Self-hosting is also possible.</p></li>
+</ul>
+</section>
+<section id="cloud-storage" class="level2" data-number="6.3">
+<h2 data-number="6.3" class="anchored" data-anchor-id="cloud-storage"><span class="header-section-number">6.3</span> Cloud Storage</h2>
+<p>Shared storage, for files other than source code.</p>
+<ul>
+<li><p><a href="https://www.box.com">Box</a></p></li>
+<li><p><a href="https://www.dropbox.com">DropBox</a></p></li>
+<li><p><a href="https://drive.google.com">Google Drive</a></p></li>
+</ul>
+</section>
+<section id="digital-media" class="level2" data-number="6.4">
+<h2 data-number="6.4" class="anchored" data-anchor-id="digital-media"><span class="header-section-number">6.4</span> Digital Media</h2>
+<ul>
+<li><p><a href="https://archive.org">Internet Archive</a> An extensive non-profit digital library of texts, movies, software, music, and more.</p></li>
+<li><p><a href="https://www.hoopladigital.com">Hoopla</a> Streaming service supported by public and academic libraries.</p></li>
+<li><p><a href="https://www.kanopy.com">Kanopy</a> Streaming service supported by public and academic libraries.</p></li>
+</ul>
+</section>
+<section id="youtube" class="level2" data-number="6.5">
+<h2 data-number="6.5" class="anchored" data-anchor-id="youtube"><span class="header-section-number">6.5</span> YouTube</h2>
+<p>It’s very easy to waste time on <a href="https://www.youtube.com">YouTube</a>, but there is also a huge amount of useful, informative, inspiring content.</p>
+<p>There is an enthusiastic community of computing-oriented channels on YouTube. They are most Linux-oriented and focus on open source software, minimalism, customization, and scripting. Here are some that I noted down.</p>
+<ul>
+<li><p><a href="https://www.youtube.com/@BreadOnPenguins">Bread on Penguins</a></p></li>
+<li><p><a href="https://www.youtube.com/@BrodieRobertson">Brodie Robertson</a></p></li>
+<li><p><a href="https://www.youtube.com/@DistroTube">Distro Tube</a></p></li>
+<li><p><a href="https://www.youtube.com/@ExplainingComputers">Explaining Computers</a> Content covers not only Linux but also hobbyist projects involving devices like the <a href="https://www.raspberrypi.com">Raspberry Pi</a>.</p></li>
+<li><p><a href="https://www.youtube.com/@gotbletu">Gotbletu</a></p></li>
+<li><p><a href="https://www.youtube.com/@LukeSmithxyz">Luke Smith</a> His videos from 2023 and earlier focused on Linux and open source software.</p></li>
+<li><p><a href="https://www.youtube.com/@tony-btw">Tony Btw</a> Well executed Linux-oriented tutorials that are relatively easy to follow.</p></li>
+</ul>
+</section>
+<section id="professional-associations" class="level2" data-number="6.6">
+<h2 data-number="6.6" class="anchored" data-anchor-id="professional-associations"><span class="header-section-number">6.6</span> Professional Associations</h2>
 <ul>
 <li><p><a href="https://www.amstat.org">ASA</a> American Statistical Association</p></li>
 <li><p><a href="https://imstat.org">IMS</a> Institute of Mathematical Statistics</p></li>
 <li><p><a href="https://www.ssc.ca">SSC</a> Statistical Society of Canada</p></li>
 </ul>
 </section>
-<section id="u.s.-census-bureau" class="level1" data-number="7">
-<h1 data-number="7"><span class="header-section-number">7</span> U.S. Census Bureau</h1>
+<section id="u.s.-census-bureau" class="level2" data-number="6.7">
+<h2 data-number="6.7" class="anchored" data-anchor-id="u.s.-census-bureau"><span class="header-section-number">6.7</span> U.S. Census Bureau</h2>
 <ul>
 <li><p><a href="https://www.census.gov/topics/research/stat-research.html">Center for Statistical Research and Methodology</a> Information about the center and technical reports.</p></li>
 <li><p><a href="https://data.census.gov">Census Data Explorer</a> Explore and download data from the decennial census, American Community Survey, and other public data releases.</p></li>
@@ -435,8 +542,8 @@ ul.task-list li input[type="checkbox"] {
 <li><p><a href="https://www.federalregister.gov/agencies/census-bureau">Federal Registry</a> U.S. Census Bureau materials at the Federal Registry.</p></li>
 </ul>
 </section>
-<section id="more-official-statistics" class="level1" data-number="8">
-<h1 data-number="8"><span class="header-section-number">8</span> More Official Statistics</h1>
+<section id="more-official-statistics" class="level2" data-number="6.8">
+<h2 data-number="6.8" class="anchored" data-anchor-id="more-official-statistics"><span class="header-section-number">6.8</span> More Official Statistics</h2>
 <ul>
 <li><p><a href="https://statspolicy.gov/FCSM/">Federal Committee on Statistical Methodology</a></p></li>
 <li><p><a href="https://www.statcan.gc.ca">Statistics Canada</a></p></li>
@@ -444,8 +551,8 @@ ul.task-list li input[type="checkbox"] {
 <li><p><a href="https://www.bls.gov">U.S. Bureau of Labor Statistics</a></p></li>
 </ul>
 </section>
-<section id="university-of-maryland-baltimore-county" class="level1" data-number="9">
-<h1 data-number="9"><span class="header-section-number">9</span> University of Maryland, Baltimore County</h1>
+<section id="university-of-maryland-baltimore-county" class="level2" data-number="6.9">
+<h2 data-number="6.9" class="anchored" data-anchor-id="university-of-maryland-baltimore-county"><span class="header-section-number">6.9</span> University of Maryland, Baltimore County</h2>
 <ul>
 <li><p><a href="https://mathstat.umbc.edu">MATH &amp; STAT</a> Department of Mathematics and Statistics</p></li>
 <li><p><a href="https://www.csee.umbc.edu">CSEE</a> Department of Computer Science and Electrical Engineering</p></li>
@@ -453,8 +560,18 @@ ul.task-list li input[type="checkbox"] {
 <li><p><a href="https://www.umbc.edu/hpcreu">HPCREU</a> REU Site: Interdisciplinary Program in High Performance Computing</p></li>
 <li><p><a href="https://www.umbc.edu/circ">CIRC</a> Center for Interdisciplinary Consulting</p></li>
 </ul>
+</section>
+<section id="domain-names" class="level2" data-number="6.10">
+<h2 data-number="6.10" class="anchored" data-anchor-id="domain-names"><span class="header-section-number">6.10</span> Domain Names</h2>
+<p>A domain name is necessary if you want to access your computer remotely and not have to memorize its IP address. Furthermore, the IP address can be changed periodically by your internet service provider. DDNS services dynamically remap your IP address to a static hostname. It is also possible to purchase a complete domain name; prestigious extensions such as <code>yourname.com</code> can run thousands of dollars per year, but more obscure ones can be obtained for just a few dollars per year.</p>
+<ul>
+<li><p><a href="https://www.cloudflare.com">Cloudflare</a> DNS registration and many other services for hosting on the web.</p></li>
+<li><p><a href="https://www.duckdns.org">DuckDNS</a> A simple DDNS service maintained by a few guys and offered for free.</p></li>
+<li><p><a href="https://www.noip.com">No-IP</a> Offers free and paid DDNS, and other DNS services. The free tier of DDNS requires periodic re-confirmation to avoid deletion of the reserved hostname.</p></li>
+</ul>
 
 
+</section>
 </section>
 
 </main> <!-- /main -->
